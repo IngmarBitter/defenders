@@ -604,11 +604,14 @@
 
 ![](pics/MosesReceivingDays.jpg style="float: right; width: 7rem")
 
-* God created over long ages; then over **six literal days He revealed** to Moses what He had done, one day's account per day
-* Related: **days of divine fiat** – six days of proclamation, fulfilled later over ages
-* Its strength: it answers **how Moses knew** – no human was there, so God must have revealed it
-* Facet kept: **God revealed the account** – Moses was not there
-* Proponents: P. J. Wiseman, *Creation Revealed in Six Days* (1948)
+* **Revelation-Day:** God created over long ages; then over **six literal days He showed** Moses what He had done, one day's account per day
+  * Its strength: it answers **how Moses knew** – no human was there, so God must have revealed it
+  * Facet kept: **God revealed the account**
+  * Proponents: P. J. Wiseman, *Creation Revealed in Six Days* (1948)
+* **Days of divine fiat:** on six literal days God **spoke** the commands; each was **fulfilled later**, over ages
+  * Its strength: the days stay **real days**, and **God's word** is at the center
+  * Facet kept: nothing new – real days and God's word are already in the core
+  * Proponents: Alan Hayward
 
 ---
 
@@ -616,9 +619,12 @@
 
 ![](pics/GodSpheresOfPower.jpg style="float: right; width: 8rem")
 
-* The proclamations **presuppose** what came before – "Let the earth bring forth" needs dry land (Craig, Excursus 5)
-* "God saw that it was good" means the work was **done** that day, not ages later
-* Exodus 20:11: "in six days the LORD **made**" – not "told"
+* **Revelation-Day:** the text narrates **making**, not showing
+  * "God made", "and it was so", "God saw that it was good" – the work is done and judged **that day**
+  * Exodus 20:11: "in six days the LORD **made**" – not "revealed"
+* **Days of fiat:** the fulfillment cannot wait ages
+  * "And it was so" closes each command **within its day**
+  * Each command presupposes the last one fulfilled – "Let the earth bring forth" needs the dry land already there (Craig, Excursus 5)
 * Cut away: **the days as days of telling instead of days of making**
 
 ---
