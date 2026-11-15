@@ -10,8 +10,8 @@
 * [The Text, Once](#slide11)
 * [How to Read Genesis](#slide24)
 * [Cutting the Facets](#slide34)
-* [The Finished Diamond](#slide77)
-* [Practical Takeaways](#slide81)
+* [The Finished Diamond](#slide78)
+* [Practical Takeaways](#slide82)
 
 ---
 
@@ -502,6 +502,19 @@
 
 ---
 
+## YEC: No Suffering to Explain
+
+![](pics/FossilFish.jpg style="float: right; width: 8rem")
+
+<p style="font-family: 'EB Garamond', serif; font-style: italic;">"Then God saw everything that He had made, and indeed **it was very good**. So the evening and the morning were the sixth day."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Genesis 1:31 (NKJV)</em></p>
+
+* Old-earth views must explain **ages of animal suffering** before the fall – on YEC there were none: suffering came with rebellion (Genesis 3:14; Romans 8:20–22)
+* Old-earth views must reconcile plants for **every beast** (Genesis 1:30) with predators long before man – on YEC the plant diet held until the fall
+* Both must explain **fossils of predation** – on YEC they date after the fall, most from the Flood
+* The skeptic's strongest objection, animal suffering before humans, loses its premise
+
+---
+
 ## YEC – Polishing
 
 ![](pics/PolishingDiamond.jpg style="float: right; width: 7rem")
@@ -785,7 +798,7 @@
 * "Parallelomania": parallels must be real, causal, and one-directional – rarely shown (Craig, Excursus 10–12)
 * A polemic against false stories **works only if the true story is true** (CMI)
 * Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods) – the engines of the Egyptian and Babylonian stories (Craig)
-* "Myth instead of history" would also remove the historical Adam (slide 78)
+* "Myth instead of history" would also remove the historical Adam (slide 79)
 * Cut away: **myth instead of history**
 
 ---
@@ -808,7 +821,7 @@
 
 * It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
 * The **genealogies anchor** the history – real people who lived and died
-* Its central truths are ours too (slide 80)
+* Its central truths are ours too (slide 81)
 * Facet kept: **the figurative layer – and the genealogical anchor**
 * The **closest rival** to the diamond
 
