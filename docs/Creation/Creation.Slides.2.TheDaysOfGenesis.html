@@ -472,7 +472,7 @@
 ![](pics/AdamNamingAnimals.jpg style="float: right; width: 7rem")
 
 * **Adam could not name all the animals in one day** → only livestock, birds, and beasts of the field – a few hundred kinds, an hour or two
-* **"At last" (Genesis 2:23 RSV) means a long wait** → it marks the end of the search, not a span (NKJV "This is now"): after the animals, finally a fitting partner
+* **"At last" (Genesis 2:23 RSV) means a long wait** → it marks the end of the search, not a time span (NKJV "This is now"): after the animals, finally a fitting partner
 
 ---
 
