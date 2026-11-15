@@ -17,7 +17,7 @@
 
 ## Where We Are: From Creation to the Days
 
-![](pics/GodCreation.jpg style="float: right; width: 8rem")
+![](pics/LetThereBeLight.jpg style="float: right; width: 8rem")
 
 * [Creation out of Nothing](Creation.Slides.1.CreationOutOfNothing.html): God created **everything** out of nothing – Genesis 1:1
 * Now the question that divides Christians: **how** and **how long**?
@@ -85,7 +85,7 @@
 
 ## The Ten Views: Day = 24 Hours
 
-![](pics/Sunset.jpg style="float: right; width: 10rem")
+![](pics/OrdinaryTwentyFourHours.jpg style="float: right; width: 10rem")
 
 * **Young-Earth Creation (YEC)**: six 24-hour days about 6,000 years ago, told accurately – whatever science the text touches, it gets right
 * **Literal Naive**: six 24-hour days, told in the obsolete science of Moses' day
