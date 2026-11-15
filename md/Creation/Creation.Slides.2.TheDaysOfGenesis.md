@@ -42,7 +42,7 @@
 
 ## Two Books, Human Readers
 
-![](pics/BibleNatureTheologyScience.svg style="float: right; width: 11rem")
+![](pics/BibleNatureTheologyScience.svg style="float: right; width: 15rem")
 
 * What we actually have is **manmade science** and **manmade theology** – both can carry human error
 * Errors on either side produce **apparent** contradictions between the two books
