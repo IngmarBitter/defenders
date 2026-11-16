@@ -10,8 +10,8 @@
 * [The Text, Once](#slide11)
 * [How to Read Genesis](#slide24)
 * [Cutting the Facets](#slide34)
-* [The Finished Diamond](#slide78)
-* [Practical Takeaways](#slide82)
+* [The Finished Diamond](#slide79)
+* [Practical Takeaways](#slide83)
 
 ---
 
@@ -123,7 +123,7 @@
 
 ## Day One: Evening and Morning
 
-![](pics/Sunset.jpg style="float: right; width: 10rem")
+![](pics/DayOneEveningMorning.jpg style="float: right; width: 12rem")
 
 <p style="font-family: 'EB Garamond', serif; font-style: italic;">"**God called the light Day**, and the darkness He called Night. **So the evening and the morning were the first day**."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Genesis 1:5 (NKJV)</em></p>
 
@@ -136,7 +136,7 @@
 
 ## Day Four: The Lights
 
-![](pics/Cosmos.jpg style="float: right; width: 10rem")
+![](pics/DayFourLights.jpg style="float: right; width: 7rem")
 
 <p style="font-family: 'EB Garamond', serif; font-style: italic;">"Then God said, 'Let there be lights in the firmament of the heavens [...]; and let them be **for signs** and seasons, and **for days and years**; and let them be for lights [...] **to give light** on the earth'; and it was so. **Then God made two great lights**: the greater light to rule the day, and the lesser light to rule the night. [...] So the evening and the morning were the fourth day."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Genesis 1:14–16, 19 (NKJV)</em></p>
 
@@ -400,11 +400,12 @@
 
 ## Diamond Cutting: How Each View Is Cut
 
-![](pics/GenesisInterpretations.svg style="float: right; width: 15rem")
+![](pics/GenesisInterpretations.svg style="float: right; width: 13rem")
 
 * Ten views, one after another – for each:
-  * **The view** – stated fairly, its strengths, the true facet it adds
-  * **Polishing** (most kept) or **Cutting** (most goes) – its weaknesses, tested with T1, T2, T3, and the texts we read
+  * **The view**, stated fairly, and its proponents
+  * **Polishing** (most kept) or **Cutting** (most goes): objections, the view's replies, rebuttals – tested with T1, T2, T3, and the texts we read
+  * **Keep** what survives; **cut** the rest
 * Core first, closest rival last – the chart sorts by science, age, and reading, not by this order
 * Each view corrects an error in science or theology (slides 3–4) – we keep what is right and build the best of all
 
@@ -415,11 +416,12 @@
 ![](pics/SixDaysCreation.jpg style="float: right; width: 7rem")
 
 * God created everything in **six consecutive 24-hour days**, then rested one day
+* Plus the genealogies: about **6,000 years** – 24-hour days alone are not a young earth (see Gap, Day-Gap, Revelation-Day)
 * Moses recorded **God's historically accurate account**, as God revealed it
 * **Yom with a number**: 359 times in the Old Testament outside Genesis 1 – always an ordinary day
 * **Yom with evening and morning**: always an ordinary day
-* Exodus 20:11: the same six days ground our work week – a pattern only ordinary days can set; ages cannot be imitated
-* Facet kept: **the historical timeline – the core**
+* Exodus 20:11: the same six days ground our work week – a pattern only ordinary days can set
+* Proponents: Henry Morris (*The Genesis Flood*, 1961), Ken Ham, Jonathan Sarfati
 
 ---
 
@@ -428,9 +430,10 @@
 ![](pics/ChurchOrdinaryDays.jpg style="float: right; width: 7rem")
 
 * Hebrew had other words for long ages (for example **olam**) – the author did not use them
-* The church's standard reading was **six ordinary days** – most fathers (Basil: "twenty-four hours fill up the space of one day"), Luther, Calvin
+* The church's standard reading was **six ordinary days** – most fathers (Basil: 24h fill one day), Luther, Calvin
 * The rare deviation went the other way: Origen and Augustine, allegorizing under Greek influence, made creation **instant** – and Augustine still held the earth under 6,000 years
-* No long-age reading of the days arises from the text before the rise of old-earth geology (around 1800)
+* No long-age reading of the days arises from the text before the rise of old-earth geology (Hutton, 1795)
+  * A meaning unlocked only after 1800 was hidden from Moses, Jesus, and Paul
 * Two meanings at once: the **historical account** and the **pattern for our week**
 
 ---
@@ -451,7 +454,7 @@
 ![](pics/FinishedWeekRest.jpg style="float: right; width: 7rem")
 
 * **"The arm of the LORD" is a metaphor** → yes, but a metaphor needs a referent – and the days sit inside the narrative, so the narrative claims them (Where Is the Vehicle?)
-* **Day 7 has no evening – God is still resting, so day 7 is still running; then it is no 24-hour day, and neither need the others be** → God dedicated **one week** to creating, with one day of rest in it; He is not still resting – "My Father has been working until now" (John 5:17)
+* **Day 7 has no evening – God is still resting, so day 7 is still running; then it is no 24-hour day, and neither need the others be** → God dedicated **one week** to creating, with one day of rest in it; He is not still resting – shabat means **ceased**, as in "shall not cease" (Gen. 8:22); "My Father has been working until now" (John 5:17)
   * He then walked with Adam and Eve, and has been at work with His people ever since: not creating any more is a continuing **state**, not a continuing **day**
 
 ---
@@ -462,7 +465,7 @@
 
 * **No sun – days 1–3 cannot be ordinary days** → God made light on day 1; the text has day and night before the sun
   * A directional light on an Earth already turning gives ordinary days from day 1 (slide 12)
-* **Trees cannot grow to full size in a day** → no creation day ran on natural law; mature from the start, like the wine at Cana, made without the years (Sarfati); command and result both fall in day 3
+* **Trees cannot grow to full size in a day** → "the earth brought forth" (Gen. 1:12): growth, sped up – no creation day ran on natural law; mature from the start, like the wine at Cana, made without the years (Sarfati); command and result both fall in day 3
 * **Water cannot drain off land in a day – the Flood took 150 days (Genesis 8:3)** → that was runoff; day 3 was a command: "and it was so"
 
 ---
@@ -519,13 +522,13 @@
 
 ![](pics/PolishingDiamond.jpg style="float: right; width: 7rem")
 
-* **Nothing essential is cut** – the timeline stands
-* Only **over-reach** is cut:
+* Cut: **over-reach**
   * Aligning the text with a scientific model risks concordism, so hold it **tentatively**:
     * Reliable so far: a rotating Earth from evening and morning
     * Weaker: an ongoing cosmic expansion from "stretches out the heavens"
     * Abandoned: the vapor canopy from "the waters above"
   * Treating fellow Christians with old-earth views as heretics – the name-calling went both ways; answer "with meekness and fear" (1 Peter 3:15), with gentleness and respect
+* Keep: **the historical timeline – the core**; nothing essential is cut
 
 ---
 
@@ -591,6 +594,16 @@
 * Mark 10:6: man and woman "from the beginning of the creation" – not at the end of a billions-of-years timeline (slide 17)
 * A prior life world is "utterly foreign to the text" – "concordism at its very worst" (Craig, Excursus 4)
 * Cut away: **a pre-Adamic world, death, and a fallen Satan before "very good"** (Genesis 1:31)
+
+---
+
+## Verse 1–2 Gap – Cutting: "When God Began"
+
+* Variant: "**When** God began to create the heavens and the earth" (Gen. 1:1 as a dependent clause, NRSV)
+  * Any amount of time before day 1 – no ruin, no fall of Satan, still six literal days
+  * Rebuttal: the Masoretic accents and all ancient versions, Septuagint included, read 1:1 as a **complete sentence**
+  * Rebuttal: Exodus 20:11 – "in six days the LORD made the heavens and the earth": they are **inside** the six days
+* Cut away: **ages before day 1**
 
 ---
 
@@ -805,7 +818,7 @@
 * "Parallelomania": parallels must be real, causal, and one-directional – rarely shown (Craig, Excursus 10–12)
 * A polemic against false stories **works only if the true story is true** (CMI)
 * Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods) – the engines of the Egyptian and Babylonian stories (Craig)
-* "Myth instead of history" would also remove the historical Adam (slide 79)
+* "Myth instead of history" would also remove the historical Adam (slide 80)
 * Cut away: **myth instead of history**
 
 ---
@@ -828,7 +841,7 @@
 
 * It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
 * The **genealogies anchor** the history – real people who lived and died
-* Its central truths are ours too (slide 81)
+* Its central truths are ours too (slide 82)
 * Facet kept: **the figurative layer – and the genealogical anchor**
 * The **closest rival** to the diamond
 
