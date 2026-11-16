@@ -534,20 +534,26 @@
 ![](pics/MosesLimitedScience.jpg style="float: right; width: 7rem")
 
 * God created in six 24-hour days, and Moses **described it with the limited science of his time**
+  * For example, the firmament (Gen. 1:6f; raqia) as a solid dome
   * The account "is completely bound to the cosmological knowledge of its time" and means to convey it – a theology that used the science it had (von Rad)
-* Facet kept: **the author meant ordinary days** – it hears the text honestly
-  * No professor of Hebrew "at any world-class university" doubts the writer meant six days "of 24 hours" – a hostile witness: James Barr, Oxford professor of Hebrew and no believer in Genesis (letter, 1984)
+  * It hears the text honestly: the author **meant ordinary days**
+    * No professor of Hebrew "at any world-class university" doubts the writer meant six days "of 24 hours" – a hostile witness: James Barr, Oxford professor of Hebrew and no believer in Genesis (letter, 1984)
 * Proponents: Gerhard von Rad, Wolfhart Pannenberg
 
 ---
 
 ## Literal Naive – Cutting
 
-![](pics/BibleInspiration.jpg style="float: right; width: 8rem")
+![](pics/BibleInspiration.jpg style="float: right; width: 5rem")
 
-* If the account is in Moses' own science, it is Moses' account – but no human was there: Genesis 1 only makes sense as **God's account, revealed**, and God has no obsolete science
-* The "obsolete" features dissolve on inspection: the firmament (raqia) is "the whole sky" (Craig, Excursus 19) – birds fly across it, lights move in it
-* Cut away: **"Moses described it with obsolete science"** – the text is God's account
+* Objection: no human was there – Genesis 1 is **God's account, revealed**, and God's science is not limited
+  * Reply: God accommodated, speaking through Moses' picture of the world
+    * Rebuttal: everyday terms ("sunrise") are not error – but God cannot assert a false cosmos
+* Objection: raqia need not be a solid dome – birds fly "across the face of the firmament" (Gen. 1:20): it is **the sky covering the whole earth**
+  * Reply: raqa means to beat out metal – a solid dome holding back the waters above
+    * Rebuttal: context determines which meaning applies – same verb, similar context: "spread forth the earth" (Isa. 42:5), and no translator puts hammered metal there
+* Keep: **the author meant ordinary days**
+* Cut: **"limited science"** – the text is God's account
 
 ---
 
