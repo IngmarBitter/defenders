@@ -433,7 +433,7 @@
 * The church's standard reading was **six ordinary days** – most fathers (Basil: 24h fill one day), Luther, Calvin
 * The rare deviation went the other way: Origen and Augustine, allegorizing under Greek influence, made creation **instant** – and Augustine still held the earth under 6,000 years
 * No long-age reading of the days arises from the text before the rise of old-earth geology (Hutton, 1795)
-  * A meaning unlocked only after 1800 was hidden from Moses, Jesus, and Paul
+  * A meaning requiring post-1800 knowledge -> Moses, Jesus, and Paul could not have understood creation week
 * Two meanings at once: the **historical account** and the **pattern for our week**
 
 ---
@@ -522,13 +522,13 @@
 
 ![](pics/PolishingDiamond.jpg style="float: right; width: 7rem")
 
+* Keep: **the historical timeline – the core**; nothing essential is cut
 * Cut: **over-reach**
   * Aligning the text with a scientific model risks concordism, so hold it **tentatively**:
     * Reliable so far: a rotating Earth from evening and morning
     * Weaker: an ongoing cosmic expansion from "stretches out the heavens"
     * Abandoned: the vapor canopy from "the waters above"
   * Treating fellow Christians with old-earth views as heretics – the name-calling went both ways; answer "with meekness and fear" (1 Peter 3:15), with gentleness and respect
-* Keep: **the historical timeline – the core**; nothing essential is cut
 
 ---
 
@@ -581,7 +581,6 @@
   * Isaiah 45:18: God "did not create it in vain (tohu)" – so, they argue, it must have **become** tohu
   * Fossil death cannot follow a "very good" creation – so it must come **before** it (Pember)
 * Then six literal 24-hour days of re-creation – explaining the fossils within a literal week
-* Facet kept: **Genesis 1:2 describes a real first state** – "without form and void": unformed and unfilled, uninhabited (see [Creation out of Nothing](Creation.Slides.1.CreationOutOfNothing.html))
 
 ---
 
@@ -589,11 +588,11 @@
 
 ![](pics/UnformedNotRuined.jpg style="float: right; width: 7rem")
 
-* Verse 2 is a circumstantial clause – "Now the earth **was**", not "**became**" (AiG; Craig agrees on the clause, though he leaves a bare time gap before verse 3 open)
-* Exodus 20:11: the heavens and the earth were made **in six days** – no ages before them
-* Mark 10:6: man and woman "from the beginning of the creation" – not at the end of a billions-of-years timeline (slide 17)
-* A prior life world is "utterly foreign to the text" – "concordism at its very worst" (Craig, Excursus 4)
-* Cut away: **a pre-Adamic world, death, and a fallen Satan before "very good"** (Genesis 1:31)
+* Objection: verse 2 is a circumstantial clause – "Now the earth **was**", not "**became**" (AiG; Craig agrees)
+  * Reply: hayah can mean "became" – Lot's wife "became a pillar of salt" (Gen. 19:26)
+    * Rebuttal: "became" there is the narrative verb form; verse 2 puts the noun first – a description, not an event
+* Objection: Isaiah 45:18 is about God's goal – "He formed it to be inhabited" – not about a ruin
+* Objection: a prior life world is "utterly foreign to the text" – "concordism at its very worst" (Craig, Excursus 4)
 
 ---
 
@@ -601,9 +600,10 @@
 
 * Variant: "**When** God began to create the heavens and the earth" (Gen. 1:1 as a dependent clause, NRSV)
   * Any amount of time before day 1 – no ruin, no fall of Satan, still six literal days
-  * Rebuttal: the Masoretic accents and all ancient versions, Septuagint included, read 1:1 as a **complete sentence**
-  * Rebuttal: Exodus 20:11 – "in six days the LORD made the heavens and the earth": they are **inside** the six days
-* Cut away: **ages before day 1**
+* Objection: the Masoretic accents and all ancient versions, Septuagint included, read 1:1 as a **complete sentence**
+* Objection to both: Exodus 20:11 – "in six days the LORD made the heavens and the earth": they are **inside** the six days
+* Keep: **Genesis 1:2 describes a real first state** – unformed and unfilled (see [Creation out of Nothing](Creation.Slides.1.CreationOutOfNothing.html))
+* Cut: **ages before day 1** – a pre-Adamic world, death, and a fallen Satan before "very good" (Genesis 1:31)
 
 ---
 
@@ -612,9 +612,7 @@
 ![](pics/LongAgesClock.jpg style="float: right; width: 7rem")
 
 * Six real 24-hour days of creative acts, **separated by long ages** in which things develop
-* Takes the days seriously as days
-* Takes God's direct creative acts seriously
-* Facet kept: **real days of divine action**
+  * Its strength: it takes the days seriously as days, and God's direct creative acts
 * Proponents: John Lennox, *Seven Days That Divide the World*
 
 ---
@@ -623,11 +621,13 @@
 
 ![](pics/ConsecutiveDaysNoGap.jpg style="float: right; width: 7rem")
 
-* "Evening and morning": each day ends and the next begins – **no room for a gap** (Craig, Excursus 4)
-* Nothing in the local or wider biblical context marks gaps; Lennox does not defend them from the text
-* It does not even fit the fossil dates: birds (day 5) before land animals (day 6)
-* Ages of developing life between the days imply death before "very good" – which contradicts Genesis 1:31 (slide 14)
-* Cut away: **ages inserted between the days**
+* Objection: "evening and morning": each day ends and the next begins – **no room for a gap** (Craig, Excursus 4)
+  * Reply: days 1–5 have no article ("a second day") – they need not be consecutive (Lennox)
+    * Rebuttal: the numbers still count one week – "in six days" (Exodus 20:11); nothing in the text marks a gap
+* Objection: it does not even fit the fossil dates: birds (day 5) before land animals (day 6)
+* Objection: ages of developing life between the days imply death before "very good" (Genesis 1:31; slide 14)
+* Keep: **real days of divine action**
+* Cut: **ages inserted between the days**
 
 ---
 
@@ -637,11 +637,9 @@
 
 * **Revelation-Day:** God created over long ages; then over **six literal days He showed** Moses what He had done, one day's account per day
   * Its strength: it answers **how Moses knew** – no human was there, so God must have revealed it
-  * Facet kept: **God revealed the account**
   * Proponents: P. J. Wiseman, *Creation Revealed in Six Days* (1948)
 * **Days of divine fiat:** on six literal days God **spoke** the commands; each was **fulfilled later**, over ages
   * Its strength: the days stay **real days**, and **God's word** is at the center
-  * Facet kept: nothing new – real days and God's word are already in the core
   * Proponents: Alan Hayward
 
 ---
@@ -650,13 +648,14 @@
 
 ![](pics/GodSpheresOfPower.jpg style="float: right; width: 8rem")
 
-* **Revelation-Day:** the text narrates **making**, not showing
-  * "God made", "and it was so", "God saw that it was good" – the work is done and judged **that day**
-  * Exodus 20:11: "in six days the LORD **made**" – not "revealed"
-* **Days of fiat:** the fulfillment cannot wait ages
-  * "And it was so" closes each command **within its day**
-  * Each command presupposes the last one fulfilled – "Let the earth bring forth" needs the dry land already there (Craig, Excursus 5)
-* Cut away: **the days as days of telling instead of days of making**
+* Objection to Revelation-Day: the text narrates **making**, not showing – "God made", "and it was so", "God saw that it was good"
+  * Reply: no human was there – God must have shown it
+    * Rebuttal: revealed, yes – but what is revealed is six days of **making**: "in six days the LORD **made**" (Exodus 20:11)
+* Objection to fiat days: "and it was so" closes each command **within its day**
+  * Reply: the command is spoken on the day; its fulfillment is reported in advance
+    * Rebuttal: each command presupposes the last one fulfilled – "Let the earth bring forth" needs the dry land already there (Craig, Excursus 5)
+* Keep: **God revealed the account**
+* Cut: **days of telling instead of days of making**
 
 ---
 
@@ -665,9 +664,8 @@
 ![](pics/day-age-timeline.png style="float: right; width: 11rem")
 
 * Six consecutive **long ages** matching the secular scientific timeline
-* Yom **can** mean a long period; day 7 is still going on; day 6 seems too full for 24 hours
-* Ross loves God's Word and God's world, and his ministry reaches people who struggle with young-earth views
-* Facet kept: **a real sequence of creative acts** – God really made, in order
+  * Yom **can** mean a long period; day 7 is still going on; day 6 seems too full for 24 hours
+  * Its strength: Ross loves God's Word and God's world, and his ministry reaches people who struggle with young-earth views
 * Proponents: Hugh Ross, Reasons to Believe (RTB)
 
 ---
@@ -690,11 +688,12 @@
 
 ![](pics/YomStretched.jpg style="float: right; width: 7rem")
 
-* Yom **can** stretch – but can it stretch **here**? Number + evening + morning, six times
-* "In my father's day, he spent six days crossing the country" – context decides, and Genesis 1 decides for 24 hours
-* Craig agrees yom here "does not mean 'age'" – though the 24-hour days could be a figure for long ages (Excursus 5); yet the days sit inside the narrative, so the narrative claims them (Where Is the Vehicle?)
-* Day 7 does not continue (slides 14, 39); day 6 is not too full (slide 41)
-* If only modern science can reveal the meaning of Genesis, then Moses, David, and the apostles could not have understood it
+* Objection: yom **can** stretch – but can it stretch **here**? Number + evening + morning, six times
+  * "In my father's day, he spent six days crossing the country" – context decides, and Genesis 1 decides for 24 hours
+  * Reply: the 24-hour days could be a figure for long ages (Craig, Excursus 5)
+    * Rebuttal: the days sit inside the narrative, so the narrative claims them (Where Is the Vehicle?)
+* Objection: day 7 does not continue (slides 14, 39); day 6 is not too full (slide 41)
+* Objection: if only modern science can reveal the meaning of Genesis, then Moses, David, and the apostles could not have understood it
 
 ---
 
@@ -702,25 +701,26 @@
 
 ![](pics/DayAgeOfficialTimeLine.jpg style="float: right; width: 11rem")
 
-* **Day 1:** sun and stars and first life are read into "the heavens and the earth"; rachaph (hovering) does not mean creating life
-* **Day 2:** hundreds of millions of years of rain, never once clear? And "no rain" (Genesis 2:5)
-* **Day 3:** flowering plants appear in the fossils 130 million years ago; who pollinates without animals? A day without the sun is no problem for plants; an age is
-* **Day 4:** verses 14–15 on day 4, verse 16 on day 1, verses 17–18 on day 4?
-* **Overlapping days:** contradicts evening-morning and the Exodus work week
+* Objection: the official timeline does not fit the days:
+  * **Day 1:** sun and stars and first life are read into "the heavens and the earth"; rachaph (hovering) does not mean creating life
+  * **Day 2:** hundreds of millions of years of rain, never once clear? And "no rain" (Genesis 2:5)
+  * **Day 3:** flowering plants appear in the fossils 130 million years ago; who pollinates without animals? A day without the sun is no problem for plants; an age is
+  * **Day 4:** verses 14–15 on day 4, verse 16 on day 1, verses 17–18 on day 4?
+  * **Overlapping days:** contradicts evening-morning and the Exodus work week
 
 ---
 
 ## Day-Age – Cutting: Death
 
-![](pics/CatEatsMouse.jpg style="float: right; width: 10rem")
+![](pics/CatEatsMouse.jpg style="float: right; width: 8rem")
 
-* Millions of years of **predation, disease, and extinction** – then called "very good" (Genesis 1:31)?
-  * Old Earth reply: predation is **God's provision** – "The young lions … seek their food from God" (Psalm 104:21)
-    * N/A to creation week: Psalm 104 is the psalmist's **worship** of God's care for today's world – Lebanon, ships, sinners (verses 16, 26, 35)
-* Plant food for man and beast (Gen. 1:29f) -> fossil predators only **after** the fall
-* **Thorns** because of the fall -> fossil thorns can't be long before man (Gen. 3:18)
-* Death is an **enemy** (1 Corinthians 15:26) – not a tool of creation
-* The curse on "every beast" (Genesis 3:14): on day-age, what changed? Nothing
+* Objection: millions of years of **predation, disease, and extinction** – then called "very good" (Genesis 1:31)?
+  * Reply: predation is **God's provision** – "The young lions … seek their food from God" (Psalm 104:21)
+    * Rebuttal: N/A to creation week – Psalm 104 is the psalmist's **worship** of God's care for today's world: Lebanon, ships, sinners (verses 16, 26, 35)
+* Objection: plant food for man and beast (Gen. 1:29f) -> fossil predators only **after** the fall
+* Objection: **thorns** because of the fall -> fossil thorns can't be long before man (Gen. 3:18)
+* Objection: death is an **enemy** (1 Corinthians 15:26) – not a tool of creation
+* Objection: the curse on "every beast" (Gen. 3:14): on day-age, what changed?
 
 ---
 
@@ -728,12 +728,12 @@
 
 ![](pics/UssherBibleTimeline.jpg style="float: right; width: 11rem")
 
-* Day-age puts Adam 50,000 to 200,000 years ago – up to **194,000 extra years** over the Bible's chronology
-* Not from Adam to Joseph: every father's age is given
-* Not since Jesus. So between Joseph and Jesus?
-* Not Joseph to Jesus either: 430 years in Egypt (Exodus 12:40), the temple begun 480 years after the Exodus in about 966 BC (1 Kings 6:1) – Jacob's family entered Egypt about 1876 BC
-* From Adam to Jesus the Bible counts the years – no room for 194,000 more
-* Cut away: **ages instead of days** – concordism
+* Objection: day-age puts Adam 50,000 to 200,000 years ago – up to **194,000 extra years** over the Bible's chronology
+  * Not from Adam to Joseph: every father's age is given
+  * Not since Jesus. So between Joseph and Jesus?
+  * Not Joseph to Jesus either: 430 years in Egypt (Exodus 12:40), the temple begun 480 years after the Exodus in about 966 BC (1 Kings 6:1) – Jacob's family entered Egypt about 1876 BC
+* Keep: **a real sequence of creative acts** – God really made, in order
+* Cut: **ages instead of days** – concordism
 
 ---
 
@@ -742,10 +742,9 @@
 ![](pics/FormingFilling.jpg style="float: right; width: 7rem")
 
 * The days are a **literary frame**, not a chronology
-* Days 1–3 **form** the realms (light, sky and sea, land); days 4–6 **fill** them (lights, birds and fish, animals and man)
-* A real pattern, noticed since the Middle Ages
-* Day 4 describes the **same event** as day 1 in more detail – so the days cannot be a sequence (Kline)
-* Facet kept: **structure – forming (days 1–3) and filling (days 4–6)**
+  * Days 1–3 **form** the realms (light, sky and sea, land); days 4–6 **fill** them (lights, birds and fish, animals and man)
+  * Its strength: a real pattern, noticed since the Middle Ages
+  * Day 4 describes the **same event** as day 1 in more detail – so the days cannot be a sequence (Kline)
 * Proponents: Henri Blocher, Meredith Kline
 
 ---
@@ -754,11 +753,13 @@
 
 ![](pics/ChronoLogical.jpg style="float: right; width: 8rem")
 
-* The pairs are not exact: the lights of day 4 are set in the firmament of **day 2**; sea creatures fill the seas of **day 3** (Craig, Excursus 6)
-* Ordinal numbers and the rise from desolation to man **suggest chronology** (Craig)
-* "Good" marks each work's **completion** in sequence; day 4 does not replay day 1 (CMI)
-* Exodus 20:8–11: the Sabbath rests **on** the history, not the history on the Sabbath
-* Cut away: **structure instead of sequence** – a well-built history is still history
+* Objection: the pairs are not exact: the lights of day 4 are set in the firmament of **day 2**; sea creatures fill the seas of **day 3** (Craig, Excursus 6)
+* Objection: ordinal numbers and the rise from desolation to man **suggest chronology** (Craig)
+  * Reply: day 4 retells day 1 (Kline)
+    * Rebuttal: "good" marks each work's **completion** in sequence; day 4 does not replay day 1 (CMI)
+* Objection: Exodus 20:8–11: the Sabbath rests **on** the history, not the history on the Sabbath
+* Keep: **structure – forming (days 1–3) and filling (days 4–6)**
+* Cut: **structure instead of sequence** – a well-built history is still history
 
 ---
 
@@ -767,9 +768,8 @@
 ![](pics/HeavenCity.jpg style="float: right; width: 7rem")
 
 * Ancient readers thought of creation as **giving function**: like a building that becomes a restaurant when it opens
-* Seven literal days **inaugurate the cosmos as God's temple**; on day 7 God takes up residence
-* It reminds us that God had a **purpose** for everything He made
-* Facet kept: **purpose – creation as God's temple, ordered for function**
+  * Seven literal days **inaugurate the cosmos as God's temple**; on day 7 God takes up residence
+  * Its strength: it reminds us that God had a **purpose** for everything He made
 * Proponents: John Walton, *The Lost World of Genesis One*
 
 ---
@@ -778,10 +778,11 @@
 
 ![](pics/CosmosTemple.jpg style="float: right; width: 7rem")
 
-* Lego: pieces (material cause), maker (efficient), blueprint (formal), a home for Lego people (final cause) – **all four**, not only the last
-* The objects of **bara** in Genesis 1 – heavens and earth, sea creatures, man – are material things that come into being when created (Craig, Excursus 7)
-* On Walton's view the land, plants, fish, birds, animals, and man were **not made** in the creation week
-* What would an eyewitness have seen that week? Walton admits the world lacked only humans in God's image and God's presence – everything else looked the same (Craig, Excursus 7)
+* Objection: Lego: pieces (material cause), maker (efficient), blueprint (formal), a home for Lego people (final cause) – **all four**, not only the last
+* Objection: on Walton's view the land, plants, fish, birds, animals, and man were **not made** in the creation week
+  * Reply: bara means to assign a function (Walton)
+    * Rebuttal: the objects of **bara** – heavens and earth, sea creatures, man – are material things that come into being when created (Craig, Excursus 7)
+* Objection: what would an eyewitness have seen that week? Walton admits the world lacked only humans in God's image and God's presence (Craig, Excursus 7)
 
 ---
 
@@ -789,11 +790,12 @@
 
 ![](pics/CosmosTemple.jpg style="float: right; width: 7rem")
 
-* On Walton's reading the week only assigned functions to things already there – so "Let there be light", "let the dry land appear", "let the earth bring forth" describe no event: every such statement is **literally false** (Craig, Excursus 7)
-* The purely functional reading is therefore "implausible (not to say ridiculous)" (Craig)
-* Day 7: if God made nothing in six days, He has nothing to **rest** from – so Walton must turn resting into **residing** in His temple
-* But Exodus 20:11 grounds our Sabbath in God's rest from **work** done in six days; "reside" is read into the text (Craig, Excursus 8)
-* Cut away: **function instead of material origins**
+* Objection: if the week only assigned functions, "Let there be light", "let the dry land appear", "let the earth bring forth" describe no event – **literally false**, "implausible (not to say ridiculous)" (Craig, Excursus 7)
+* Objection: day 7: if God made nothing in six days, He has nothing to **rest** from
+  * Reply: resting is **residing** in His temple (Walton)
+    * Rebuttal: Exodus 20:11 grounds our Sabbath in God's rest from **work** done in six days; "reside" is read into the text (Craig, Excursus 8)
+* Keep: **purpose – creation as God's temple, ordered for function**
+* Cut: **function instead of material origins**
 
 ---
 
@@ -805,7 +807,6 @@
   * God is uncreated, alone, sovereign over all – no other gods
   * Man, not the sun, is the crown of creation – God's image
   * Weekly Sabbath rest instead of the sun god's daily fight with chaos
-* Facet kept: **polemic** – a pointed attack on the rival stories: **Genesis answers the ancient Near Eastern myths**
 * Proponents: Miller and Soden, *In the Beginning … We Misunderstood* (Craig, Excursus 9)
 
 ---
@@ -814,12 +815,13 @@
 
 ![](pics/TrueStoryVsMyth.jpg style="float: right; width: 7rem")
 
-* Miller and Soden admit the "Egyptian myth" is a mosaic they had to assemble from bits across 2,000 years of inscriptions (Craig, Excursus 9)
-* "Parallelomania": parallels must be real, causal, and one-directional – rarely shown (Craig, Excursus 10–12)
-* A polemic against false stories **works only if the true story is true** (CMI)
-* Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods) – the engines of the Egyptian and Babylonian stories (Craig)
-* "Myth instead of history" would also remove the historical Adam (slide 80)
-* Cut away: **myth instead of history**
+* Objection: the "Egyptian myth" is a mosaic assembled from 2,000 years of inscriptions (Craig, Excursus 9)
+* Objection: "parallelomania": parallels must be real, causal, and one-directional – rarely shown (Craig, Excursus 10–12)
+* Objection: Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods) (Craig)
+* Objection: a polemic against false stories **works only if the true story is true** (CMI)
+* Objection: "myth instead of history" would also remove the historical Adam (slide 80)
+* Keep: **polemic – Genesis answers the ancient Near Eastern myths**
+* Cut: **myth instead of history**
 
 ---
 
@@ -842,7 +844,6 @@
 * It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
 * The **genealogies anchor** the history – real people who lived and died
 * Its central truths are ours too (slide 82)
-* Facet kept: **the figurative layer – and the genealogical anchor**
 * The **closest rival** to the diamond
 
 ---
@@ -912,7 +913,8 @@
 * **The talking serpent:** a miracle here would make God "the author of the Fall" (Craig) – but a creature used by a fallen creature is no miracle of God (compare Judas, John 13:27)
 * Deciding what God may have done by what seems plausible is **concordism in reverse** – modern plausibility read into the text
 * Genre is found from the text: Genesis 1–11 uses the same narrative form as Genesis 12–50
-* Polished off: **"figurative, so it did not happen"** – the referents stay; only the "palpably false" test goes
+* Keep: **the figurative layer – and the genealogical anchor**
+* Cut: **"figurative, so it did not happen"** – the referents stay; only the "palpably false" test goes
 
 ---
 
@@ -921,7 +923,7 @@
 ![](pics/GenesisInterpretations.svg style="float: right; width: 15rem")
 
 * **YEC**: the historical core, kept whole – only over-reach polished off
-* **Literal Naive**: the author meant days – "obsolete science" cut
+* **Literal Naive**: the author meant days – "limited science" cut
 * **Verse 1–2 Gap**: a real first state – a pre-Adamic world cut
 * **Day-Gap**: real days of divine action – inserted ages cut
 * **Revelation-Day**: God revealed it – days of telling cut
