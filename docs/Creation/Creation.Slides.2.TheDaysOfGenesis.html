@@ -534,10 +534,9 @@
 ![](pics/MosesLimitedScience.jpg style="float: right; width: 7rem")
 
 * God created in six 24-hour days, and Moses **described it with the limited science of his time**
-* The account "is completely bound to the cosmological knowledge of its time" and means to convey it – a theology that used the science it had (von Rad)
-* Its strength: it hears the text honestly – the author **meant ordinary days**
-* No professor of Hebrew "at any world-class university" doubts the writer meant six days "of 24 hours" – a hostile witness: James Barr, Oxford professor of Hebrew and no believer in Genesis (letter, 1984)
-* Facet kept: **the author meant ordinary days**
+  * The account "is completely bound to the cosmological knowledge of its time" and means to convey it – a theology that used the science it had (von Rad)
+* Facet kept: **the author meant ordinary days** – it hears the text honestly
+  * No professor of Hebrew "at any world-class university" doubts the writer meant six days "of 24 hours" – a hostile witness: James Barr, Oxford professor of Hebrew and no believer in Genesis (letter, 1984)
 * Proponents: Gerhard von Rad, Wolfhart Pannenberg
 
 ---
@@ -697,8 +696,10 @@
 ![](pics/CatEatsMouse.jpg style="float: right; width: 10rem")
 
 * Millions of years of **predation, disease, and extinction** – then called "very good" (Genesis 1:31)?
-* Plant food for man and beast (Genesis 1:29–30) – fossil predators must come **after** the fall
-* Fossil **thorns** are dated long before man – but thorns came with the curse (Genesis 3:18)
+  * Old Earth reply: predation is **God's provision** – "The young lions … seek their food from God" (Psalm 104:21)
+    * N/A to creation week: Psalm 104 is the psalmist's **worship** of God's care for today's world – Lebanon, ships, sinners (verses 16, 26, 35)
+* Plant food for man and beast (Gen. 1:29f) -> fossil predators only **after** the fall
+* **Thorns** because of the fall -> fossil thorns can't be long before man (Gen. 3:18)
 * Death is an **enemy** (1 Corinthians 15:26) – not a tool of creation
 * The curse on "every beast" (Genesis 3:14): on day-age, what changed? Nothing
 
