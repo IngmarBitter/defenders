@@ -703,10 +703,12 @@
 
 * Objection: the official timeline does not fit the days:
   * **Day 1:** sun and stars and first life are read into "the heavens and the earth"; rachaph (hovering) does not mean creating life
-  * **Day 2:** hundreds of millions of years of rain, never once clear? And "no rain" (Genesis 2:5)
-  * **Day 3:** flowering plants appear in the fossils 130 million years ago; who pollinates without animals? A day without the sun is no problem for plants; an age is
+  * **Day 2:** hundreds of millions of years of rain, never once clear? And "no rain" (Gen. 2:5)
+  * **Day 3:** plants an age before the sun (day 4) and their pollinators (days 5–6)?
   * **Day 4:** verses 14–15 on day 4, verse 16 on day 1, verses 17–18 on day 4?
-  * **Overlapping days:** contradicts evening-morning and the Exodus work week
+  * **Days 3, 5, 6:** the fossils put fish before fruit trees, and land animals before birds and whales
+    * Reply: the ages **overlap** – each day's work runs on into the next days
+      * Rebuttal: contradicts evening-morning and the Exodus work week
 
 ---
 
@@ -717,8 +719,10 @@
 * Objection: millions of years of **predation, disease, and extinction** – then called "very good" (Genesis 1:31)?
   * Reply: predation is **God's provision** – "The young lions … seek their food from God" (Psalm 104:21)
     * Rebuttal: N/A to creation week – Psalm 104 is the psalmist's **worship** of God's care for today's world: Lebanon, ships, sinners (verses 16, 26, 35)
-* Objection: plant food for man and beast (Gen. 1:29f) -> fossil predators only **after** the fall
-* Objection: **thorns** because of the fall -> fossil thorns can't be long before man (Gen. 3:18)
+* Objection: plant food for man and beast (Gen. 1:29f)
+  * -> fossil predators only **after** the fall
+* Objection: **thorns** because of the fall (Gen. 3:18)
+  * -> fossil thorns can't be long before man
 * Objection: death is an **enemy** (1 Corinthians 15:26) – not a tool of creation
 * Objection: the curse on "every beast" (Gen. 3:14): on day-age, what changed?
 
