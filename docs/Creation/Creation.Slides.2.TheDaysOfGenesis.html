@@ -406,6 +406,7 @@
   * **The view**, stated fairly, and its proponents
   * **Polishing** (most kept) or **Cutting** (most goes): objections, the view's replies, rebuttals – tested with T1, T2, T3, and the texts we read
   * **Keep** what survives; **cut** the rest
+* **Rank** evangelical / all Christians: rough popularity estimates
 * Core first, closest rival last – the chart sorts by science, age, and reading, not by this order
 * Each view corrects an error in science or theology (slides 3–4) – we keep what is right and build the best of all
 
@@ -421,7 +422,7 @@
 * **Yom with a number**: 359 times in the Old Testament outside Genesis 1 – always an ordinary day
 * **Yom with evening and morning**: always an ordinary day
 * Exodus 20:11: the same six days ground our work week – a pattern only ordinary days can set
-* Proponents: Henry Morris (*The Genesis Flood*, 1961), Ken Ham, Jonathan Sarfati
+* Proponents: Henry Morris, Ken Ham, Jonathan Sarfati · Rank 1 / 1
 
 ---
 
@@ -541,7 +542,7 @@
   * The account "is completely bound to the cosmological knowledge of its time" and means to convey it – a theology that used the science it had (von Rad)
   * It hears the text honestly: the author **meant ordinary days**
     * No professor of Hebrew "at any world-class university" doubts the writer meant six days "of 24 hours" – a hostile witness: James Barr, Oxford professor of Hebrew and no believer in Genesis (letter, 1984)
-* Proponents: Gerhard von Rad, Wolfhart Pannenberg
+* Proponents: Gerhard von Rad, Wolfhart Pannenberg · Rank: evangelical 10, all Christians 3
 
 ---
 
@@ -568,7 +569,7 @@
   * **Billions of years** and a pre-Adamic world
   * The fall of Satan
   * A judgment ("Lucifer's flood") that left the earth ruined and empty – the gap reading of "without form and void"
-* Proponents: Thomas Chalmers (1814), Scofield Reference Bible (1909)
+* Proponents: Thomas Chalmers (1814), Scofield Reference Bible (1909) · Rank: evangelical 6, all Christians 8
 
 ---
 
@@ -613,7 +614,7 @@
 
 * Six real 24-hour days of creative acts, **separated by long ages** in which things develop
   * Its strength: it takes the days seriously as days, and God's direct creative acts
-* Proponents: John Lennox, *Seven Days That Divide the World*
+* Proponents: John Lennox, *Seven Days That Divide the World* · Rank: evangelical 7, all Christians 9
 
 ---
 
@@ -637,10 +638,10 @@
 
 * **Revelation-Day:** God created over long ages; then over **six literal days He showed** Moses what He had done, one day's account per day
   * Its strength: it answers **how Moses knew** – no human was there, so God must have revealed it
-  * Proponents: P. J. Wiseman, *Creation Revealed in Six Days* (1948)
+  * Proponents: P. J. Wiseman, *Creation Revealed in Six Days* (1948) · Rank: evangelical 8, all Christians 10
 * **Days of divine fiat:** on six literal days God **spoke** the commands; each was **fulfilled later**, over ages
   * Its strength: the days stay **real days**, and **God's word** is at the center
-  * Proponents: Alan Hayward
+  * Proponents: Alan Hayward · Rank: evangelical 8, all Christians 10
 
 ---
 
@@ -666,7 +667,7 @@
 * Six consecutive **long ages** matching the secular scientific timeline
   * Yom **can** mean a long period; day 7 is still going on; day 6 seems too full for 24 hours
   * Its strength: Ross loves God's Word and God's world, and his ministry reaches people who struggle with young-earth views
-* Proponents: Hugh Ross, Reasons to Believe (RTB)
+* Proponents: Hugh Ross, Reasons to Believe (RTB) · Rank: evangelical 2, all Christians 5
 
 ---
 
@@ -749,7 +750,7 @@
   * Days 1–3 **form** the realms (light, sky and sea, land); days 4–6 **fill** them (lights, birds and fish, animals and man)
   * Its strength: a real pattern, noticed since the Middle Ages
   * Day 4 describes the **same event** as day 1 in more detail – so the days cannot be a sequence (Kline)
-* Proponents: Henri Blocher, Meredith Kline
+* Proponents: Henri Blocher, Meredith Kline · Rank: evangelical 3, all Christians 2
 
 ---
 
@@ -774,7 +775,7 @@
 * Ancient readers thought of creation as **giving function**: like a building that becomes a restaurant when it opens
   * Seven literal days **inaugurate the cosmos as God's temple**; on day 7 God takes up residence
   * Its strength: it reminds us that God had a **purpose** for everything He made
-* Proponents: John Walton, *The Lost World of Genesis One*
+* Proponents: John Walton, *The Lost World of Genesis One* · Rank: evangelical 4, all Christians 7
 
 ---
 
@@ -811,7 +812,7 @@
   * God is uncreated, alone, sovereign over all – no other gods
   * Man, not the sun, is the crown of creation – God's image
   * Weekly Sabbath rest instead of the sun god's daily fight with chaos
-* Proponents: Miller and Soden, *In the Beginning … We Misunderstood* (Craig, Excursus 9)
+* Proponents: Miller and Soden, *In the Beginning … We Misunderstood* (Craig, Excursus 9) · Rank: evangelical 9, all Christians 4
 
 ---
 
@@ -837,7 +838,7 @@
 * But with a real **interest in history**: the genealogies arrange it on a line of time (Jacobsen; Wenham: "proto-history")
 * Real people and events "clothed in the metaphorical language of myth" – blended like **coffee and cream**, not sortable like marbles in a bag: which parts are which cannot be told apart
 * Adam and his sin are **historical** (Romans 5) – affirmed firmly
-* Proponents: William Lane Craig (Excursus 13–21)
+* Proponents: William Lane Craig (Excursus 13–21) · Rank: evangelical 5, all Christians 6
 
 ---
 
