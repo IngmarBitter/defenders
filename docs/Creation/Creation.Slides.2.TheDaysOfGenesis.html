@@ -849,7 +849,7 @@
 
 ## Mytho-History: Craig's Case
 
-![](pics/CoffeeAndCream.jpg style="float: right; width: 7rem")
+![](pics/RainingCatsAndDogs.jpg style="float: right; width: 7rem")
 
 * Genesis 1–11 shares with the myths their **themes and etiological motifs** – present realities explained by primeval events
 * Figurative language is **true without being literal**: "It's raining cats and dogs"
@@ -861,7 +861,7 @@
 
 ## Mytho-History: The Closest Rival
 
-![](pics/CoffeeAndCream.jpg style="float: right; width: 7rem")
+![](pics/TwoDiamondsClosestRival.jpg style="float: right; width: 7rem")
 
 * It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
 * The **genealogies anchor** the history – real people who lived and died
