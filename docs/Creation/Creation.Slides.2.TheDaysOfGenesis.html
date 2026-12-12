@@ -667,7 +667,7 @@
 * Six consecutive **long ages** matching the secular scientific timeline
   * Yom **can** mean a long period; day 7 is still going on; day 6 seems too full for 24 hours
   * Adam and Eve are **real** – 50,000 to 200,000 years ago
-  * Its strength: Ross loves God's Word and God's world, and his ministry reaches people who struggle with young-earth views
+  * Its strength: it takes nature seriously and keeps a **real order** of creative acts and a **real Adam**
 * Proponents: Hugh Ross, Reasons to Believe (RTB) · Rank: evangelical 2, all Christians 5
 
 ---
@@ -751,8 +751,8 @@
 
 * The days are a **literary frame**, not a chronology
   * Days 1–3 **form** the realms (light, sky and sea, land); days 4–6 **fill** them (lights, birds and fish, animals and man)
-  * Its strength: a real pattern, noticed since the Middle Ages
   * Day 4 describes the **same event** as day 1 in more detail – so the days cannot be a sequence (Kline)
+  * Its strength: a real pattern, noticed since the Middle Ages
 * Proponents: Henri Blocher, Meredith Kline · Rank: evangelical 3, all Christians 2
 
 ---
@@ -764,7 +764,7 @@
 * Objection: the pairs are not exact: the lights of day 4 are set in the firmament of **day 2**; sea creatures fill the seas of **day 3**
 * Objection: ordinal numbers and the rise from desolation to man **suggest chronology**
   * Reply: day 4 retells day 1 (Kline)
-    * Rebuttal: "good" marks each work's **completion** in sequence; day 4 does not replay day 1
+    * Rebuttal: day 4 **makes** the lights (verse 16), on a numbered day with its own evening and morning – a new event, not a replay
 * Objection: Exodus 20:8–11: the Sabbath rests **on** the history, not the history on the Sabbath
 * Keep: **structure – forming (days 1–3) and filling (days 4–6)**
 * Cut: **structure instead of sequence** – a well-built history is still history
@@ -787,7 +787,7 @@
 
 ![](pics/LegoHouseBlueprint.jpg style="float: right; width: 7rem")
 
-* Objection: Lego: pieces (material cause), maker (efficient), blueprint (formal), a home for Lego people (final cause) – **all four**, not only the last
+* Objection: making has **four causes** (Aristotle) – Lego pieces (material), builder (efficient), blueprint (formal), a home for Lego people (final): Walton keeps only the last
 * Objection: on Walton's view the land, plants, fish, birds, animals, and man were **not made** in the creation week
   * Reply: bara means **only** to assign a function (Walton)
     * Rebuttal: the objects of **bara** – heavens and earth, sea creatures, man – are material things that come into being when created
@@ -825,11 +825,11 @@
 
 ![](pics/TrueStoryVsMyth.jpg style="float: right; width: 7rem")
 
-* Objection: the "Egyptian myth" is a mosaic assembled from 2,000 years of inscriptions
+* Objection: the "Egyptian myth" is a mosaic of 2,000 years of inscriptions – no one story for Moses to answer
 * Objection: "parallelomania": Genesis is the true account – so Egypt's is the **copy**, not the source
 * Objection: Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods)
 * Objection: a polemic against false stories **works only if the true story is true**
-* Objection: "myth instead of history" would also remove the historical Adam (slide 80)
+* Objection: "myth instead of history" removes the historical Adam too (slide 80)
 * Keep: **polemic – Genesis answers the ancient Near Eastern myths**
 * Cut: **myth instead of history**
 
@@ -839,22 +839,11 @@
 
 ![](pics/CoffeeAndCream.jpg style="float: right; width: 7rem")
 
-* Genesis 1–11 is **myth** in the scholar's sense – a traditional sacred narrative that anchors present realities in the primeval past
+* Genesis 1–11 is **myth** in the same scholar's sense (slide 67)
 * But with a real **interest in history**: the genealogies arrange it on a line of time (Jacobsen; Wenham: "proto-history")
 * Real people and events "clothed in the metaphorical language of myth" – blended like **coffee and cream**, not sortable like marbles in a bag: which parts are which cannot be told apart
 * Adam and his sin are **historical** (Romans 5) – affirmed firmly
 * Proponents: William Lane Craig · Rank: evangelical 5, all Christians 6
-
----
-
-## Mytho-History: The Closest Rival
-
-![](pics/CoffeeAndCream.jpg style="float: right; width: 7rem")
-
-* It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
-* The **genealogies anchor** the history – real people who lived and died
-* Its central truths are ours too (slide 82)
-* The **closest rival** to the diamond
 
 ---
 
@@ -867,6 +856,17 @@
 * Myths are **plastic** (they vary between tellers) and **flexible** (they change over time) – so their societies did not take them literalistically
 * Some features seem "palpably false" if literal: a talking snake, fruit that gives knowledge, a rainless earth watered by a mist
 * So: real history in the figurative dress of myth – now we test whether the dress removes the referents
+
+---
+
+## Mytho-History: The Closest Rival
+
+![](pics/CoffeeAndCream.jpg style="float: right; width: 7rem")
+
+* It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
+* The **genealogies anchor** the history – real people who lived and died
+* Its central truths are ours too (slide 82)
+* The **closest rival** to the diamond
 
 ---
 
@@ -887,7 +887,7 @@
 
 ![](pics/TreeDryLush.jpg style="float: right; width: 10rem")
 
-* **A rainless Earth "fantastic"?** Genesis 2's opening snapshot: "a mist went up" (2:6) – not a forever climate
+* **A rainless Earth "fantastic" (Craig)?** Genesis 2's opening snapshot: "a mist went up" (2:6) – not a forever climate
   * After the Fall the ground is cursed (Genesis 3:17–19); rain can now be too much or too little
 * **Genesis 1 and 2 inconsistent?** Genesis 2 **zooms in on day 6**: a garden, a man, a naming, a woman – a close-up, not a second order
 * **Plants (2:5):** "shrub and grain of the field = cultivated plants" is too clever by half (Craig) – but 2:5 states conditions (no rain, no tiller), not causes: the garden is planted for the man (2:8)
@@ -949,7 +949,7 @@
 * **Literary Framework**: forming and filling – "instead of sequence" cut
 * **Functional Creation**: purpose and function – "only function" cut
 * **Creation Myth**: the polemic – "myth instead of history" cut
-* **Mytho-History**: the figurative layer – its referents restored
+* **Mytho-History**: the figurative layer – "figurative, so it did not happen" cut
 
 ---
 
@@ -988,7 +988,7 @@
 
 ![](pics/GodCreated.jpg style="float: right; width: 11rem")
 
-* Ten truths, condensed – common ground with other Christians:
+* Craig's ten truths, condensed to six – common ground with other Christians:
   * God is one, the transcendent Creator; He designed the world and its life
   * Man is the pinnacle of creation, able to know God; male and female, equal, made for marriage
   * Work is good; human discovery is our God-given calling – the root of science
@@ -1021,7 +1021,7 @@
 
 * Read **out of** the text, not into it – neither science nor plausibility gets the first word
 * Every figure has a **referent** – "figurative" never means "did not happen"
-* The six days ground **our week**: work six, rest one – worship the Creator every Sabbath
+* The six days ground **our week**: work six, rest one – worship the Creator every Sunday
 * Death is an **enemy** from the fall, not a tool of creation – and Christ has defeated it
 * Genesis is the foundation of the gospel: a real Adam needs a real Last Adam
 
@@ -1035,7 +1035,7 @@
 * **William Lane Craig**, *Defenders 4: Excursus on Creation*, Parts 1–21, and *Doctrine of Man*, Parts 12–14
   * Full notes: https://www.reasonablefaith.org/podcasts/defenders-podcast-series-4
 * **Creation Ministries International (CMI)**: **Calvin Smith**, *Genesis: The Missing Piece of the Puzzle* (2015), the two towers; **Sarfati**; with **AiG** and **ICR** articles
-* **Ross**, **Walton**, **Blocher**, **Kline**, **Lennox**, **Miller and Soden** – the views; **Barr** – the hostile witness; with **von Rad**, **Pannenberg**, **Chalmers**, **Scofield**, **Pember**, **Jacobsen**, **Wenham**, **Sarna**
+* **Ross**, **Walton**, **Blocher**, **Kline**, **Lennox**, **Miller and Soden** – the views; **Barr** – the hostile witness; with **von Rad**, **Pannenberg**, **Chalmers**, **Scofield**, **Pember**, **Dundes**, **Jacobsen**, **Wenham**, **Sarna**
 * **Aquinas**, **Augustine** – the reading rules; **Davis Young** – the method
 
 ---
