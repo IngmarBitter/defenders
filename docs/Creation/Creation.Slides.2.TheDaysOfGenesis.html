@@ -208,7 +208,7 @@
 <p style="font-family: 'EB Garamond', serif; font-style: italic;">"**Every moving thing that lives shall be food for you**. I have given you all things, even as the green herbs."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Genesis 9:3 (NKJV)</em></p>
 
 * Plants for man **and** beast at the start; meat is added **for man** after the Flood
-* Plants are not nephesh chayyah ("living soul") life – eating plants is not death in the Hebrew sense (CMI)
+* Plants are not nephesh chayyah ("living soul") life – eating plants is not death in the Hebrew sense
 
 ---
 
@@ -307,7 +307,7 @@
 * Genesis has historical account, careful wording, high structure, and symbolic meaning – **all in chapter 1**
 * **Historical:** Adam and Eve were real people, with a lineage all the way to Jesus; God really made all things in the creation week
 * **Symbolic:** Adam = "man", Eve = "mother of all living", God breathing into Adam, God walking with Adam
-* Genesis 1 uses the Hebrew narrative verb form (waw-consecutive) of history, not the parallelism of Hebrew poetry (CMI)
+* Genesis 1 uses the Hebrew narrative verb form (waw-consecutive) of history, not the parallelism of Hebrew poetry
 * No rhyme, but **highly patterned** – refrains on all six days, sevens ("good" 7 times, "God" 35), forming then filling – easy to remember and retell
 
 ---
@@ -443,7 +443,7 @@
 
 ![](pics/SixOrdinaryDays.jpg style="float: right; width: 7rem")
 
-* "A perfectly feasible interpretation", Craig concedes – but not the only one (Excursus 3). His reasons, all about the word yom:
+* "A perfectly feasible interpretation", Craig concedes – but not the only one. His reasons, all about the word yom:
   * **Even if yom means 24 hours here, the wider context may use the days as a metaphor for something longer** → gladly, as a layer **on top of** the literal history – never in its place (the diamond)
   * **"In the day" (Genesis 2:4) uses yom broadly** → yes, as the idiom "when" – no number, no evening-morning
   * **Hosea 6:2 "third day" is non-literal** → the "two … three" idiom (Job 5:19; Amos 1:3): the numbers are not counted, but "quick and sure" only works with short days (Sarfati)
@@ -593,7 +593,7 @@
   * Reply: hayah can mean "became" – Lot's wife "became a pillar of salt" (Gen. 19:26)
     * Rebuttal: "became" there is the narrative verb form; verse 2 puts the noun first – a description, not an event
 * Objection: Isaiah 45:18 is about God's goal – "He formed it to be inhabited" – not about a ruin
-* Objection: a prior life world is "utterly foreign to the text" – "concordism at its very worst" (Craig, Excursus 4)
+* Objection: a prior life world is "utterly foreign to the text" – "concordism at its very worst" (Craig)
 
 ---
 
@@ -622,7 +622,7 @@
 
 ![](pics/ConsecutiveDaysNoGap.jpg style="float: right; width: 7rem")
 
-* Objection: "evening and morning": each day ends and the next begins – **no room for a gap** (Craig, Excursus 4)
+* Objection: "evening and morning": each day ends and the next begins – **no room for a gap**
   * Reply: days 1–5 have no article ("a second day") – they need not be consecutive (Lennox)
     * Rebuttal: the numbers still count one week – "in six days" (Exodus 20:11); nothing in the text marks a gap
 * Objection: it does not even fit the fossil dates: birds (day 5) before land animals (day 6)
@@ -654,7 +654,7 @@
     * Rebuttal: revealed, yes – but what is revealed is six days of **making**: "in six days the LORD **made**" (Exodus 20:11)
 * Objection to fiat days: "and it was so" closes each command **within its day**
   * Reply: the command is spoken on the day; its fulfillment is reported in advance
-    * Rebuttal: each command presupposes the last one fulfilled – "Let the earth bring forth" needs the dry land already there (Craig, Excursus 5)
+    * Rebuttal: each command presupposes the last one fulfilled – "Let the earth bring forth" needs the dry land already there
 * Keep: **God revealed the account**
 * Cut: **days of telling instead of days of making**
 
@@ -692,7 +692,7 @@
 
 * Objection: yom **can** stretch – but can it stretch **here**? Number + evening + morning, six times
   * "In my father's day, he spent six days crossing the country" – context decides, and Genesis 1 decides for 24 hours
-  * Reply: the 24-hour days could be a figure for long ages (Craig, Excursus 5)
+  * Reply: the 24-hour days could be a figure for long ages
     * Rebuttal: the days sit inside the narrative, so the narrative claims them (Where Is the Vehicle?)
 * Objection: day 7 does not continue (slides 14, 39); day 6 is not too full (slide 41)
 * Objection: if only modern science can reveal the meaning of Genesis, then Moses, David, and the apostles could not have understood it
@@ -761,10 +761,10 @@
 
 ![](pics/ChronoLogical.jpg style="float: right; width: 8rem")
 
-* Objection: the pairs are not exact: the lights of day 4 are set in the firmament of **day 2**; sea creatures fill the seas of **day 3** (Craig, Excursus 6)
-* Objection: ordinal numbers and the rise from desolation to man **suggest chronology** (Craig)
+* Objection: the pairs are not exact: the lights of day 4 are set in the firmament of **day 2**; sea creatures fill the seas of **day 3**
+* Objection: ordinal numbers and the rise from desolation to man **suggest chronology**
   * Reply: day 4 retells day 1 (Kline)
-    * Rebuttal: "good" marks each work's **completion** in sequence; day 4 does not replay day 1 (CMI)
+    * Rebuttal: "good" marks each work's **completion** in sequence; day 4 does not replay day 1
 * Objection: Exodus 20:8–11: the Sabbath rests **on** the history, not the history on the Sabbath
 * Keep: **structure – forming (days 1–3) and filling (days 4–6)**
 * Cut: **structure instead of sequence** – a well-built history is still history
@@ -785,13 +785,13 @@
 
 ## FC – Cutting: The Things Made
 
-![](pics/CosmosTemple.jpg style="float: right; width: 7rem")
+![](pics/LegoHouseBlueprint.jpg style="float: right; width: 7rem")
 
 * Objection: Lego: pieces (material cause), maker (efficient), blueprint (formal), a home for Lego people (final cause) – **all four**, not only the last
 * Objection: on Walton's view the land, plants, fish, birds, animals, and man were **not made** in the creation week
-  * Reply: bara means to assign a function (Walton)
-    * Rebuttal: the objects of **bara** – heavens and earth, sea creatures, man – are material things that come into being when created (Craig, Excursus 7)
-* Objection: what would an eyewitness have seen that week? Walton admits the world lacked only humans in God's image and God's presence (Craig, Excursus 7)
+  * Reply: bara means **only** to assign a function (Walton)
+    * Rebuttal: the objects of **bara** – heavens and earth, sea creatures, man – are material things that come into being when created
+* Objection: Walton grants the week adds only **image-status** and **God moving in** – an eyewitness would see no plants, animals, or lights come to be
 
 ---
 
@@ -799,10 +799,10 @@
 
 ![](pics/CosmosTemple.jpg style="float: right; width: 7rem")
 
-* Objection: if the week only assigned functions, "Let there be light", "let the dry land appear", "let the earth bring forth" describe no event – **literally false**, "implausible (not to say ridiculous)" (Craig, Excursus 7)
+* Objection: if the week only assigned functions, "Let there be light", "let the dry land appear", "let the earth bring forth" describe no event – **literally false**, "implausible (not to say ridiculous)" (Craig)
 * Objection: day 7: if God made nothing in six days, He has nothing to **rest** from
   * Reply: resting is **residing** in His temple (Walton)
-    * Rebuttal: Exodus 20:11 grounds our Sabbath in God's rest from **work** done in six days; "reside" is read into the text (Craig, Excursus 8)
+    * Rebuttal: Exodus 20:11 grounds our Sabbath in God's rest from **work** done in six days; "reside" is read into the text
 * Keep: **purpose and function** – creation as God's temple, ordered for function
 * Cut: **only function, without material origins**
 
@@ -810,13 +810,14 @@
 
 ## Creation Myth
 
-![](pics/Pyramids.jpg style="float: right; width: 10rem")
+![](pics/ManNotTheSun.jpg style="float: right; width: 7rem")
 
+* **Myth** here is not "falsehood", but a traditional sacred narrative that grounds present realities in the primordial past (Dundes)
 * Genesis recasts Egyptian creation stories to **correct their theology**:
   * God is uncreated, alone, sovereign over all – no other gods
   * Man, not the sun, is the crown of creation – God's image
   * Weekly Sabbath rest instead of the sun god's daily fight with chaos
-* Proponents: Miller and Soden, *In the Beginning … We Misunderstood* (Craig, Excursus 9) · Rank: evangelical 9, all Christians 4
+* Proponents: Miller and Soden, *In the Beginning … We Misunderstood* · Rank: evangelical 9, all Christians 4
 
 ---
 
@@ -824,10 +825,10 @@
 
 ![](pics/TrueStoryVsMyth.jpg style="float: right; width: 7rem")
 
-* Objection: the "Egyptian myth" is a mosaic assembled from 2,000 years of inscriptions (Craig, Excursus 9)
-* Objection: "parallelomania": parallels must be real, causal, and one-directional – rarely shown (Craig, Excursus 10–12)
-* Objection: Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods) (Craig)
-* Objection: a polemic against false stories **works only if the true story is true** (CMI)
+* Objection: the "Egyptian myth" is a mosaic assembled from 2,000 years of inscriptions
+* Objection: "parallelomania": Genesis is the true account – so Egypt's is the **copy**, not the source
+* Objection: Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods)
+* Objection: a polemic against false stories **works only if the true story is true**
 * Objection: "myth instead of history" would also remove the historical Adam (slide 80)
 * Keep: **polemic – Genesis answers the ancient Near Eastern myths**
 * Cut: **myth instead of history**
@@ -842,7 +843,7 @@
 * But with a real **interest in history**: the genealogies arrange it on a line of time (Jacobsen; Wenham: "proto-history")
 * Real people and events "clothed in the metaphorical language of myth" – blended like **coffee and cream**, not sortable like marbles in a bag: which parts are which cannot be told apart
 * Adam and his sin are **historical** (Romans 5) – affirmed firmly
-* Proponents: William Lane Craig (Excursus 13–21) · Rank: evangelical 5, all Christians 6
+* Proponents: William Lane Craig · Rank: evangelical 5, all Christians 6
 
 ---
 
@@ -861,10 +862,10 @@
 
 ![](pics/CoffeeAndCream.jpg style="float: right; width: 7rem")
 
-* Genesis 1–11 shares with the myths their **themes and etiological motifs** – present realities explained by primeval events (Excursus 13)
-* Figurative language is **true without being literal**: "It's raining cats and dogs" (Excursus 17)
-* Myths are **plastic** (they vary between tellers) and **flexible** (they change over time) – so their societies did not take them literalistically (Excursus 17–18)
-* Some features seem "palpably false" if literal: a talking snake, fruit that gives knowledge, a rainless earth watered by a mist (Excursus 19–20)
+* Genesis 1–11 shares with the myths their **themes and etiological motifs** – present realities explained by primeval events
+* Figurative language is **true without being literal**: "It's raining cats and dogs"
+* Myths are **plastic** (they vary between tellers) and **flexible** (they change over time) – so their societies did not take them literalistically
+* Some features seem "palpably false" if literal: a talking snake, fruit that gives knowledge, a rainless earth watered by a mist
 * So: real history in the figurative dress of myth – now we test whether the dress removes the referents
 
 ---
@@ -873,7 +874,7 @@
 
 ![](pics/EveReachingForFruit.jpg style="float: right; width: 10rem")
 
-* Features read as figurative because they seem **"palpably false"** if literal (Craig, Excursus 19–20) – but each has a referent:
+* Features read as figurative because they seem **"palpably false"** if literal (Craig) – but each has a referent:
   * **Trees:** the tree of life returns, real, in Revelation 2:7; 22:2
   * **Serpent:** "that serpent of old, called the Devil and Satan" (Revelation 12:9)
   * **Cherubim:** real beings – in the tabernacle (Exodus 25), seen by Ezekiel (Ezekiel 1; 10)
@@ -886,9 +887,10 @@
 
 ![](pics/TreeDryLush.jpg style="float: right; width: 10rem")
 
-* **A rainless Earth "fantastic"?** The text supplies how it was watered – "a mist went up" (Genesis 2:6)
+* **A rainless Earth "fantastic"?** Genesis 2's opening snapshot: "a mist went up" (2:6) – not a forever climate
+  * After the Fall the ground is cursed (Genesis 3:17–19); rain can now be too much or too little
 * **Genesis 1 and 2 inconsistent?** Genesis 2 **zooms in on day 6**: a garden, a man, a naming, a woman – a close-up, not a second order
-* **Plants (2:5):** "shrub and grain of the field = cultivated plants" is too clever by half (Craig, Excursus 20) – but 2:5 states conditions (no rain, no tiller), not causes: the garden is planted for the man (2:8)
+* **Plants (2:5):** "shrub and grain of the field = cultivated plants" is too clever by half (Craig) – but 2:5 states conditions (no rain, no tiller), not causes: the garden is planted for the man (2:8)
 * **Animals (2:19):** "formed" can be pluperfect (NIV "had formed"); only beasts of the field and birds are brought to be named
 
 ---
@@ -897,7 +899,7 @@
 
 ![](pics/ScrollWithGoldLetters.jpg style="float: right; width: 10rem")
 
-* Add up the years and Noah is alive when Abraham is born; Shem outlives Abraham – "seems crazy" (Craig, Excursus 15)
+* Add up the years and Noah is alive when Abraham is born; Shem outlives Abraham – "seems crazy" (Craig)
 * That is exactly what Ussher's chart shows, and nothing in the text objects – incredulity, not exegesis
 * Counted years with fathers' ages are chronicle style, not myth – even Jacobsen marks numbers as the historian's interest
 * The 10 + 10 symmetry (Sarna) is the author's arrangement of real names – Jude 14 still counts Enoch "the seventh from Adam"
@@ -908,7 +910,7 @@
 
 ![](pics/GodUnlimitedPower.jpg style="float: right; width: 8rem")
 
-* The fruit are not miraculous – they work "even contrary to God's will" (Craig, Excursus 19) → then a **created** property, like bread nourishing or hemlock killing; God's command opposed the eating, not the tree's working
+* The fruit are not miraculous – they work "even contrary to God's will" (Craig) → then a **created** property, like bread nourishing or hemlock killing; God's command opposed the eating, not the tree's working
 * The knowledge of good and evil came from the **act** of disobedience, not from chemistry (Genesis 3:7)
 * God guards the tree of life because it is real and works (Genesis 3:22–24) – and it returns "for the healing of the nations" (Revelation 22:2)
 * A real tree of life is **no harder** for the Creator than a real Adam
@@ -962,7 +964,7 @@
 * "From the beginning of the creation" (Jesus, Mark 10:6) – marriage grounded in the first pair
 * Luke 3 traces Jesus' genealogy back to Adam; "from one blood" all nations (Acts 17:26)
 * Through one man sin and death entered (Paul, Romans 5:12); "as in Adam all die" (1 Corinthians 15:22)
-* An act inside a fiction cannot have effects outside it – so Adam is **historical** (Craig, Doctrine of Man 14)
+* An act inside a fiction cannot have effects outside it – so Adam is **historical**
 * Jesus and Paul read Genesis as **history**
 
 ---
@@ -975,7 +977,7 @@
 * **Structure:** forming and filling (Framework)
 * **Purpose:** the cosmos as God's temple (Walton)
 * **Polemic:** God alone, against the myths (Miller and Soden)
-* **Figure:** the trees, the rib, the days carry meaning (Craig) – every figure with its referent
+* **Figure:** the trees, the rib, the days carry meaning – every figure with its referent
 * **Moral:** the Sabbath pattern
 * **Also kept:** the author meant days (Literal Naive), a first state (Gap), real days of divine action (Day-Gap), sequence (Day-Age), revelation (Revelation-Day)
 * The whole outshines its facets: God layered all of these into **one artful text**
@@ -986,7 +988,7 @@
 
 ![](pics/GodCreated.jpg style="float: right; width: 11rem")
 
-* Ten truths, condensed – common ground with other Christians (Craig, Excursus 21):
+* Ten truths, condensed – common ground with other Christians:
   * God is one, the transcendent Creator; He designed the world and its life
   * Man is the pinnacle of creation, able to know God; male and female, equal, made for marriage
   * Work is good; human discovery is our God-given calling – the root of science
