@@ -777,7 +777,8 @@
 
 * Ancient readers thought of creation as **giving function**: like a building that becomes a restaurant when it opens
   * Seven literal days **inaugurate the cosmos as God's temple**; on day 7 God takes up residence
-  * Its strength: it reminds us that God had a **purpose** for everything He made
+  * Genesis 1 is **not about material origins** – it tells how things got their function, not how they were made
+  * Its strength: a real **layer of meaning** – the cosmos as God's temple, everything made for a purpose and serving a function
 * Proponents: John Walton, *The Lost World of Genesis One* · Rank: evangelical 4, all Christians 7
 
 ---
@@ -802,8 +803,8 @@
 * Objection: day 7: if God made nothing in six days, He has nothing to **rest** from
   * Reply: resting is **residing** in His temple (Walton)
     * Rebuttal: Exodus 20:11 grounds our Sabbath in God's rest from **work** done in six days; "reside" is read into the text (Craig, Excursus 8)
-* Keep: **purpose – creation as God's temple, ordered for function**
-* Cut: **function instead of material origins**
+* Keep: **purpose and function** – creation as God's temple, ordered for function
+* Cut: **only function, without material origins**
 
 ---
 
@@ -944,7 +945,7 @@
 
 * **Day-Age**: a real sequence of creative acts – ages for days cut
 * **Literary Framework**: forming and filling – "instead of sequence" cut
-* **Functional Creation**: purpose – "no material origins" cut
+* **Functional Creation**: purpose and function – "only function" cut
 * **Creation Myth**: the polemic – "myth instead of history" cut
 * **Mytho-History**: the figurative layer – its referents restored
 
