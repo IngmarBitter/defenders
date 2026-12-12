@@ -71,6 +71,8 @@ All ten items below were applied on 2026-10-10 (new slides: "Mytho-History: Crai
 46. **Lucy quotes are 1971 to 2000.** Fix: state the years and frame it as a live debate with Boyd and Silk's "some anthropologists are not convinced" line. Add Mayr's admission of the abrupt appearance of Homo and BioLogos's "the gap is real".
 47. **No fossil images in the repo.** Fix: extract the Lucy, erectus, Neanderthal, and "two groups" chart images from the GodScience 8MonkeysAndHumans pptx into pics.
 
+71. **Human dispersion and the age of modern man against a recent Adam** (class question, 2026-12-06, Day-Age session). Anatomically modern humans dated to at least 200,000 years; megaliths such as Stonehenge and the French stone rows; how a population from Adam about 6,000 years ago, and from Babel after the Flood, spread far enough and grew large enough to build them by about 4,000 years ago. Fix: maps and dispersion patterns, with population growth from eight people (item 25) and the post-Babel spread; a slide "Enough People, Enough Time?".
+
 ## Deck 8 – Providence
 
 48. **"The Logical Order" leaks the verdict** before any Scripture. Fix: neutral wording: Arminianism, foreknowledge of what will happen then plan; Molinism claims free choices are known before the decree, and whether that is coherent and biblical is what the deck weighs.

@@ -666,6 +666,7 @@
 
 * Six consecutive **long ages** matching the secular scientific timeline
   * Yom **can** mean a long period; day 7 is still going on; day 6 seems too full for 24 hours
+  * Adam and Eve are **real** – 50,000 to 200,000 years ago
   * Its strength: Ross loves God's Word and God's world, and his ministry reaches people who struggle with young-earth views
 * Proponents: Hugh Ross, Reasons to Believe (RTB) · Rank: evangelical 2, all Christians 5
 
@@ -700,13 +701,15 @@
 
 ## Day-Age – Cutting: The Days
 
-![](pics/DayAgeOfficialTimeLine.jpg style="float: right; width: 11rem")
+![](pics/DayAgeOfficialTimeLine.jpg style="float: right; width: 8rem")
 
 * Objection: the official timeline does not fit the days:
-  * **Day 1:** sun and stars and first life are read into "the heavens and the earth"; rachaph (hovering) does not mean creating life
-  * **Day 2:** hundreds of millions of years of rain, never once clear? And "no rain" (Gen. 2:5)
+  * **Day 1:** sun, stars, and first life read into "the heavens and the earth"; rachaph (hovering) is not creating life
+  * **Day 2:** hundreds of millions of years of cloud, yet "no rain" (Gen. 2:5)?
   * **Day 3:** plants an age before the sun (day 4) and their pollinators (days 5–6)?
-  * **Day 4:** verses 14–15 on day 4, verse 16 on day 1, verses 17–18 on day 4?
+  * **Day 4:** "God made two great lights" (verse 16)
+    * Reply: day 4 only made them **visible** – hidden by cloud since day 1 (Ross)
+      * Rebuttal: then verse 16 jumps back to day 1 mid-paragraph; no evidence for the clouds
   * **Days 3, 5, 6:** the fossils put fish before fruit trees, and land animals before birds and whales
     * Reply: the ages **overlap** – each day's work runs on into the next days
       * Rebuttal: contradicts evening-morning and the Exodus work week
@@ -720,8 +723,8 @@
 * Objection: millions of years of **predation, disease, and extinction** – then called "very good" (Genesis 1:31)?
   * Reply: predation is **God's provision** – "The young lions … seek their food from God" (Psalm 104:21)
     * Rebuttal: N/A to creation week – Psalm 104 is the psalmist's **worship** of God's care for today's world: Lebanon, ships, sinners (verses 16, 26, 35)
-* Objection: plant food for man and beast (Gen. 1:29f)
-  * -> fossil predators only **after** the fall
+  * Reply: only **human** death came with the fall (Rom. 5:12)
+    * Rebuttal: the beasts too were given plants to eat (Gen. 1:29f) -> fossil predators only **after** the fall
 * Objection: **thorns** because of the fall (Gen. 3:18)
   * -> fossil thorns can't be long before man
 * Objection: death is an **enemy** (1 Corinthians 15:26) – not a tool of creation
@@ -737,7 +740,7 @@
   * Not from Adam to Joseph: every father's age is given
   * Not since Jesus. So between Joseph and Jesus?
   * Not Joseph to Jesus either: 430 years in Egypt (Exodus 12:40), the temple begun 480 years after the Exodus in about 966 BC (1 Kings 6:1) – Jacob's family entered Egypt about 1876 BC
-* Keep: **a real sequence of creative acts** – God really made, in order
+* Keep: **a real sequence of creative acts** – God really made, in order; God made man directly – no ape ancestry
 * Cut: **ages instead of days** – concordism
 
 ---
