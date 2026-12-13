@@ -10,8 +10,8 @@
 * [The Text, Once](#slide11)
 * [How to Read Genesis](#slide24)
 * [Cutting the Facets](#slide34)
-* [The Finished Diamond](#slide80)
-* [Practical Takeaways](#slide84)
+* [The Finished Diamond](#slide81)
+* [Practical Takeaways](#slide85)
 
 ---
 
@@ -846,7 +846,7 @@
 * Objection: "parallelomania": Genesis is the true account – so Egypt's is the **copy**, not the source
 * Objection: Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods)
 * Objection: a polemic against false stories **works only if the true story is true**
-* Objection: "myth instead of history" removes the historical Adam too (slide 81)
+* Objection: "myth instead of history" removes the historical Adam too (slide 82)
 * <span class="keep"></span>Keep the addition: **polemic – Genesis answers the ancient Near Eastern myths**
 * Cut the replacement: **myth instead of history**
 
@@ -860,7 +860,8 @@
 * But with a real **interest in history**: the genealogies arrange it on a line of time (Jacobsen; Wenham: "proto-history")
 * Real people and events "clothed in the metaphorical language of myth" – blended like **coffee and cream**, not sortable like marbles in a bag: which parts are which cannot be told apart
 * Adam and his sin are **historical** (Romans 5) – affirmed firmly
-* Proponents: William Lane Craig · Rank: evangelical 5, all Christians 6
+  * Adam and Eve about **750,000+ years** ago – *Homo heidelbergensis*
+* Proponents: William Lane Craig, *In Quest of the Historical Adam* (2021) · Rank: evangelical 5, all Christians 6
 
 ---
 
@@ -882,7 +883,7 @@
 
 * It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
 * The **genealogies anchor** the history – real people who lived and died
-* Its central truths are ours too (slide 83)
+* Its central truths are ours too (slide 84)
 * The **closest rival** to the diamond
 
 ---
@@ -923,7 +924,7 @@
 
 ---
 
-## Mytho-History – Polishing: "Fantastic"
+## Mytho-History – Polishing: The Trees
 
 ![](pics/TreeWorksAsCreated.jpg style="float: right; width: 7rem")
 
@@ -931,6 +932,16 @@
 * The knowledge of good and evil came from the **act** of disobedience, not from chemistry (Genesis 3:7)
 * God guards the tree of life because it is real and works (Genesis 3:22–24) – and it returns "for the healing of the nations" (Revelation 22:2)
 * A real tree of life is **no harder** for the Creator than a real Adam
+
+---
+
+## Mytho-History – Polishing: Craig's Arguments
+
+![](pics/UssherBibleTimeline.jpg style="float: right; width: 9rem")
+
+* **Shared themes with the myths?** Shared **memory** of real events – the Flood above all; the myths distort what Genesis records
+* **Myths are plastic and flexible?** Genesis is not: one fixed text, copied with care – no rival versions in Israel
+* **Adam 750,000+ years ago?** The genealogies are **counted** – even Day-Age's 200,000 years did not fit (slide 61)
 
 ---
 
@@ -942,7 +953,7 @@
 * Deciding what God may have done by what seems plausible is **concordism in reverse** – modern plausibility read into the text
 * Genre is found from the text: Genesis 1–11 uses the same narrative form as Genesis 12–50
 * <span class="keep"></span>Keep the addition: **the figurative layer – and the genealogical anchor**
-* Cut the subtraction: **"figurative, so it did not happen"** – the referents stay; only the "palpably false" test goes
+* Cut the subtraction: **"palpably false, so not as described"** – the referents stay
 
 ---
 
@@ -963,10 +974,10 @@
 ![](pics/GenesisInterpretations.svg style="float: right; width: 15rem")
 
 * **Day-Age**: a real sequence of creative acts – ages for days cut
-* **Literary Framework**: forming and filling – "instead of sequence" cut
-* **Functional Creation**: purpose and function – "only function" cut
+* **Literary Framework**: forming and filling – "no real sequence" cut
+* **Functional Creation**: purpose and function – "no material making" cut
 * **Creation Myth**: the polemic – "myth instead of history" cut
-* **Mytho-History**: the figurative layer – "figurative, so it did not happen" cut
+* **Mytho-History**: the figurative layer – "not as described" cut
 
 ---
 
@@ -1027,6 +1038,7 @@
   * Framework: "Yes, the structure is beautiful – and it is history"
   * Walton: "Yes, God had a purpose – and He also made the things"
   * Ross: "Yes, God made in order – and in days"
+  * Craig: "Yes, the figures carry meaning – and they point to real events"
 * They are brothers and sisters; this is not a gospel issue to settle first
 * Avoid starting here with non-Christians – start with Christ
 
@@ -1053,7 +1065,7 @@
 * **William Lane Craig**, *Defenders 4: Excursus on Creation*, Parts 1–21, and *Doctrine of Man*, Parts 12–14
   * Full notes: https://www.reasonablefaith.org/podcasts/defenders-podcast-series-4
 * **Creation Ministries International (CMI)**: **Calvin Smith**, *Genesis: The Missing Piece of the Puzzle* (2015), the two towers; **Sarfati**; with **AiG** and **ICR** articles
-* **Ross**, **Walton**, **Blocher**, **Kline**, **Lennox**, **Miller and Soden** – the views; **Barr** – the hostile witness; with **von Rad**, **Pannenberg**, **Chalmers**, **Scofield**, **Pember**, **Dundes**, **Jacobsen**, **Wenham**, **Sarna**
+* **Ross**, **Walton**, **Blocher**, **Kline**, **Irons**, **Lennox**, **Miller and Soden** – the views; **Barr** – the hostile witness; with **von Rad**, **Pannenberg**, **Chalmers**, **Scofield**, **Pember**, **Dundes**, **Jacobsen**, **Wenham**, **Sarna**
 * **Aquinas**, **Augustine** – the reading rules; **Davis Young** – the method
 
 ---
