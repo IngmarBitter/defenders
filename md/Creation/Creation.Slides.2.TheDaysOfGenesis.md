@@ -10,8 +10,8 @@
 * [The Text, Once](#slide11)
 * [How to Read Genesis](#slide24)
 * [Cutting the Facets](#slide34)
-* [The Finished Diamond](#slide79)
-* [Practical Takeaways](#slide83)
+* [The Finished Diamond](#slide80)
+* [Practical Takeaways](#slide84)
 
 ---
 
@@ -100,7 +100,7 @@
 ![](pics/LongAgesClock.jpg style="float: right; width: 7rem")
 
 * **Day-Age** or **Progressive Creation**: each day a long age, in the order of the secular scientific timeline
-* **Literary Framework**: the days are a literary pattern – forming, then filling – not a chronology
+* **Literary Framework**: the days are a literary pattern – forming, then filling – not a sequence
 * **Functional Creation**: seven days inaugurate the cosmos as God's temple – no material origins
 * **Creation Myth**: Genesis recasts the Egyptian myths to correct their theology
 * **Mytho-History**: real history in the figurative dress of myth – the days and trees figurative
@@ -404,8 +404,8 @@
 
 * Ten views, one after another – for each:
   * **The view**, stated fairly, and its proponents
-  * **Polishing** (most kept) or **Cutting** (most goes): objections, the view's replies, rebuttals – tested with T1, T2, T3, and the texts we read
-  * **Keep** what survives; **cut** the rest
+  * **Polishing** or **Cutting**: objections, replies, rebuttals – tested with T1–T3 and the texts
+  * Most views **add** a true facet (**keep**) and **subtract** or **replace** another (**cut**)
 * **Rank** evangelical / all Christians: rough popularity estimates
 * Core first, closest rival last – the chart sorts by science, age, and reading, not by this order
 * Each view corrects an error in science or theology (slides 3–4) – we keep what is right and build the best of all
@@ -548,7 +548,7 @@
 
 ## Literal Naive – Cutting
 
-![](pics/BibleInspiration.jpg style="float: right; width: 5rem")
+![](pics/GodSpokeTheCosmos.jpg style="float: right; width: 5rem")
 
 * Objection: no human was there – Genesis 1 is **God's account, revealed**, and God's science is not limited
   * Reply: God accommodated, speaking through Moses' picture of the world
@@ -556,8 +556,8 @@
 * Objection: raqia need not be a solid dome – birds fly "across the face of the firmament" (Gen. 1:20): it is **the sky covering the whole earth**
   * Reply: raqa means to beat out metal – a solid dome holding back the waters above
     * Rebuttal: context determines which meaning applies – same verb, similar context: "spread forth the earth" (Isa. 42:5), and no translator puts hammered metal there
-* Keep: **the author meant ordinary days**
-* Cut: **"limited science"** – the text is God's account
+* <span class="keep"></span>Keep the addition: **the author meant ordinary days**
+* Cut the subtraction: **"limited science"** – the text is God's account
 
 ---
 
@@ -599,12 +599,14 @@
 
 ## Verse 1–2 Gap – Cutting: "When God Began"
 
+![](pics/EarthAlreadyThereDawn.jpg style="float: right; width: 7rem")
+
 * Variant: "**When** God began to create the heavens and the earth" (Gen. 1:1 as a dependent clause, NRSV)
-  * Any amount of time before day 1 – no ruin, no fall of Satan, still six literal days
+  * Any time before day 1 – no ruin, no fall of Satan, six literal days
 * Objection: the Masoretic accents and all ancient versions, Septuagint included, read 1:1 as a **complete sentence**
 * Objection to both: Exodus 20:11 – "in six days the LORD made the heavens and the earth": they are **inside** the six days
-* Keep: **Genesis 1:2 describes a real first state** – unformed and unfilled (see [Creation out of Nothing](Creation.Slides.1.CreationOutOfNothing.html))
-* Cut: **ages before day 1** – a pre-Adamic world, death, and a fallen Satan before "very good" (Genesis 1:31)
+* <span class="keep"></span>Keep: **Genesis 1:2 describes a real first state** – unformed and unfilled (see [Creation out of Nothing](Creation.Slides.1.CreationOutOfNothing.html))
+* Cut the replacement: **ages before day 1** – a pre-Adamic world, death, and a fallen Satan before "very good" (Genesis 1:31)
 
 ---
 
@@ -627,8 +629,8 @@
     * Rebuttal: the numbers still count one week – "in six days" (Exodus 20:11); nothing in the text marks a gap
 * Objection: it does not even fit the fossil dates: birds (day 5) before land animals (day 6)
 * Objection: ages of developing life between the days imply death before "very good" (Genesis 1:31; slide 14)
-* Keep: **real days of divine action**
-* Cut: **ages inserted between the days**
+* <span class="keep"></span>Keep: **real days of divine action**
+* Cut the replacement: **ages inserted between the days**
 
 ---
 
@@ -647,7 +649,7 @@
 
 ## Revelation-Day – Cutting
 
-![](pics/GodSpheresOfPower.jpg style="float: right; width: 8rem")
+![](pics/MakingNotShowing.jpg style="float: right; width: 6rem")
 
 * Objection to Revelation-Day: the text narrates **making**, not showing – "God made", "and it was so", "God saw that it was good"
   * Reply: no human was there – God must have shown it
@@ -655,8 +657,8 @@
 * Objection to fiat days: "and it was so" closes each command **within its day**
   * Reply: the command is spoken on the day; its fulfillment is reported in advance
     * Rebuttal: each command presupposes the last one fulfilled – "Let the earth bring forth" needs the dry land already there
-* Keep: **God revealed the account**
-* Cut: **days of telling instead of days of making**
+* <span class="keep"></span>Keep: **God revealed the account**
+* Cut the replacement: **days of telling instead of days of making**
 
 ---
 
@@ -688,7 +690,7 @@
 
 ## Day-Age – Cutting: Yom
 
-![](pics/YomStretched.jpg style="float: right; width: 7rem")
+![](pics/YomWordStretched.jpg style="float: right; width: 7rem")
 
 * Objection: yom **can** stretch – but can it stretch **here**? Number + evening + morning, six times
   * "In my father's day, he spent six days crossing the country" – context decides, and Genesis 1 decides for 24 hours
@@ -718,7 +720,7 @@
 
 ## Day-Age – Cutting: Death
 
-![](pics/CatEatsMouse.jpg style="float: right; width: 8rem")
+![](pics/PredationAfterFall.jpg style="float: right; width: 7rem")
 
 * Objection: millions of years of **predation, disease, and extinction** – then called "very good" (Genesis 1:31)?
   * Reply: predation is **God's provision** – "The young lions … seek their food from God" (Psalm 104:21)
@@ -740,8 +742,8 @@
   * Not from Adam to Joseph: every father's age is given
   * Not since Jesus. So between Joseph and Jesus?
   * Not Joseph to Jesus either: 430 years in Egypt (Exodus 12:40), the temple begun 480 years after the Exodus in about 966 BC (1 Kings 6:1) – Jacob's family entered Egypt about 1876 BC
-* Keep: **a real sequence of creative acts** – God really made, in order; God made man directly – no ape ancestry
-* Cut: **ages instead of days** – concordism
+* <span class="keep"></span>Keep: **a real sequence of creative acts** – God really made, in order; God made man directly – no ape ancestry
+* Cut the replacement: **ages instead of days** – concordism
 
 ---
 
@@ -749,35 +751,47 @@
 
 ![](pics/FormingFilling.jpg style="float: right; width: 7rem")
 
-* The days are a **literary frame**, not a chronology
+* The days are a **literary frame**, not a sequence
   * Days 1–3 **form** the realms (light, sky and sea, land); days 4–6 **fill** them (lights, birds and fish, animals and man)
-  * Day 4 describes the **same event** as day 1 in more detail – so the days cannot be a sequence (Kline)
-  * Its strength: a real pattern, noticed since the Middle Ages
-* Proponents: Henri Blocher, Meredith Kline · Rank: evangelical 3, all Christians 2
+  * In time, but **not in sequence**: day 4 recalls day 1 in the same words ("to divide the light from the darkness") – creation kingdoms, then creature kings who **rule** them (Kline)
+  * Its strength: a real, **intentional** literary form – noticed since the Middle Ages
+* Proponents: Henri Blocher, Meredith Kline, Lee Irons · Rank: evangelical 3, all Christians 2
 
 ---
 
-## Literary Framework – Cutting
+## Literary Framework – Cutting: The Pairs
 
-![](pics/ChronoLogical.jpg style="float: right; width: 8rem")
+![](pics/FrameworkPairsOff.jpg style="float: right; width: 7rem")
 
-* Objection: the pairs are not exact: the lights of day 4 are set in the firmament of **day 2**; sea creatures fill the seas of **day 3**
-* Objection: ordinal numbers and the rise from desolation to man **suggest chronology**
-  * Reply: day 4 retells day 1 (Kline)
-    * Rebuttal: day 4 **makes** the lights (verse 16), on a numbered day with its own evening and morning – a new event, not a replay
+* Objection: if structure is the **only** point, it should be clean – yet even Kline grants the pairs are off: the lights of day 4 are set in the firmament of **day 2**; sea creatures fill the seas of **day 3**
+* Objection: the text contains an **ordered sequence**:
+  * first, second … sixth **count** a sequence
+  * desolation rises to man **in order**
+  * Reply: day 4 **recalls** day 1 in the same words (Kline)
+    * Rebuttal: recalling is not replaying – day 4 **makes** the lights (verse 16), on its own numbered day
+    * Rebuttal: the reply defends the **structure** – the objection is not against structure, but against **subtracting the sequence**
+
+---
+
+## Literary Framework – Cutting: The Sequence
+
+![](pics/SabbathOnHistory.jpg style="float: right; width: 7rem")
+
 * Objection: Exodus 20:8–11: the Sabbath rests **on** the history, not the history on the Sabbath
-* Keep: **structure – forming (days 1–3) and filling (days 4–6)**
-* Cut: **structure instead of sequence** – a well-built history is still history
+* Objection: the verb form – "And God said … and it was so … and God saw" (waw-consecutive: "and then") – is **sequential narrative**, not poetry (slide 26)
+* <span class="keep"></span>Keep the addition: **structure – forming (days 1–3) and filling (days 4–6)**
+* Cut the subtraction: **no real sequence** – a well-built history is still history
 
 ---
 
 ## Functional Creation (FC)
 
-![](pics/HeavenCity.jpg style="float: right; width: 7rem")
+![](pics/RestaurantOpening.jpg style="float: right; width: 7rem")
 
 * Ancient readers thought of creation as **giving function**: like a building that becomes a restaurant when it opens
   * Seven literal days **inaugurate the cosmos as God's temple**; on day 7 God takes up residence
   * Genesis 1 is **not about material origins** – it tells how things got their function, not how they were made
+  * Walton still affirms creation out of nothing – from the rest of Scripture, not from Genesis 1
   * Its strength: a real **layer of meaning** – the cosmos as God's temple, everything made for a purpose and serving a function
 * Proponents: John Walton, *The Lost World of Genesis One* · Rank: evangelical 4, all Christians 7
 
@@ -791,7 +805,10 @@
 * Objection: on Walton's view the land, plants, fish, birds, animals, and man were **not made** in the creation week
   * Reply: bara means **only** to assign a function (Walton)
     * Rebuttal: the objects of **bara** – heavens and earth, sea creatures, man – are material things that come into being when created
-* Objection: Walton grants the week adds only **image-status** and **God moving in** – an eyewitness would see no plants, animals, or lights come to be
+* Objection: function **presupposes** the thing
+  * A fish must exist before it can fill the sea
+* Objection: Walton grants the week adds only **image-status** and **God moving in**
+  * So plants, animals, lights were made **before** Genesis 1:1 – or in the week, **undescribed**
 
 ---
 
@@ -803,8 +820,8 @@
 * Objection: day 7: if God made nothing in six days, He has nothing to **rest** from
   * Reply: resting is **residing** in His temple (Walton)
     * Rebuttal: Exodus 20:11 grounds our Sabbath in God's rest from **work** done in six days; "reside" is read into the text
-* Keep: **purpose and function** – creation as God's temple, ordered for function
-* Cut: **only function, without material origins**
+* <span class="keep"></span>Keep the addition: **purpose and function** – creation as God's temple, ordered for function
+* Cut the subtraction: **no material making** in the creation account
 
 ---
 
@@ -829,9 +846,9 @@
 * Objection: "parallelomania": Genesis is the true account – so Egypt's is the **copy**, not the source
 * Objection: Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods)
 * Objection: a polemic against false stories **works only if the true story is true**
-* Objection: "myth instead of history" removes the historical Adam too (slide 80)
-* Keep: **polemic – Genesis answers the ancient Near Eastern myths**
-* Cut: **myth instead of history**
+* Objection: "myth instead of history" removes the historical Adam too (slide 81)
+* <span class="keep"></span>Keep the addition: **polemic – Genesis answers the ancient Near Eastern myths**
+* Cut the replacement: **myth instead of history**
 
 ---
 
@@ -839,7 +856,7 @@
 
 ![](pics/CoffeeAndCream.jpg style="float: right; width: 7rem")
 
-* Genesis 1–11 is **myth** in the same scholar's sense (slide 67)
+* Genesis 1–11 is **myth** in the same scholar's sense (slide 68)
 * But with a real **interest in history**: the genealogies arrange it on a line of time (Jacobsen; Wenham: "proto-history")
 * Real people and events "clothed in the metaphorical language of myth" – blended like **coffee and cream**, not sortable like marbles in a bag: which parts are which cannot be told apart
 * Adam and his sin are **historical** (Romans 5) – affirmed firmly
@@ -865,7 +882,7 @@
 
 * It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
 * The **genealogies anchor** the history – real people who lived and died
-* Its central truths are ours too (slide 82)
+* Its central truths are ours too (slide 83)
 * The **closest rival** to the diamond
 
 ---
@@ -908,7 +925,7 @@
 
 ## Mytho-History – Polishing: "Fantastic"
 
-![](pics/GodUnlimitedPower.jpg style="float: right; width: 8rem")
+![](pics/TreeWorksAsCreated.jpg style="float: right; width: 7rem")
 
 * The fruit are not miraculous – they work "even contrary to God's will" (Craig) → then a **created** property, like bread nourishing or hemlock killing; God's command opposed the eating, not the tree's working
 * The knowledge of good and evil came from the **act** of disobedience, not from chemistry (Genesis 3:7)
@@ -919,13 +936,13 @@
 
 ## Mytho-History – Polishing: The Verdict
 
-![](pics/GodUnlimitedPower.jpg style="float: right; width: 8rem")
+![](pics/SerpentUsedNotMiracle.jpg style="float: right; width: 7rem")
 
 * **The talking serpent:** a miracle here would make God "the author of the Fall" (Craig) – but a creature used by a fallen creature is no miracle of God (compare Judas, John 13:27)
 * Deciding what God may have done by what seems plausible is **concordism in reverse** – modern plausibility read into the text
 * Genre is found from the text: Genesis 1–11 uses the same narrative form as Genesis 12–50
-* Keep: **the figurative layer – and the genealogical anchor**
-* Cut: **"figurative, so it did not happen"** – the referents stay; only the "palpably false" test goes
+* <span class="keep"></span>Keep the addition: **the figurative layer – and the genealogical anchor**
+* Cut the subtraction: **"figurative, so it did not happen"** – the referents stay; only the "palpably false" test goes
 
 ---
 
@@ -980,7 +997,7 @@
 * **Figure:** the trees, the rib, the days carry meaning – every figure with its referent
 * **Moral:** the Sabbath pattern
 * **Also kept:** the author meant days (Literal Naive), a first state (Gap), real days of divine action (Day-Gap), sequence (Day-Age), revelation (Revelation-Day)
-* The whole outshines its facets: God layered all of these into **one artful text**
+* The whole outshines its facets – **one artful text**; facets add **meaning**, they never change the **age**
 
 ---
 
@@ -1024,6 +1041,7 @@
 * The six days ground **our week**: work six, rest one – worship the Creator every Sunday
 * Death is an **enemy** from the fall, not a tool of creation – and Christ has defeated it
 * Genesis is the foundation of the gospel: a real Adam needs a real Last Adam
+* We see facets now, more in heaven (1 Corinthians 13:12) – don't let the fine print crowd out **living** the gospel
 
 ---
 
@@ -1049,6 +1067,7 @@
 
 ---
 
+<style>li:has(> .keep) { margin-top: 0.6em; }</style>
 <!-- Markdeep slides stuff -->
 <script>
     markdeepSlidesOptions = {
