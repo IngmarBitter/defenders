@@ -897,18 +897,19 @@
   * **Serpent:** "that serpent of old, called the Devil and Satan" (Revelation 12:9)
   * **Cherubim:** real beings – in the tabernacle (Exodus 25), seen by Ezekiel (Ezekiel 1; 10)
   * **God walking:** real closeness in a real place
-  * **Days:** a real week behind the Sabbath pattern (Exodus 20:11)
+  * **Days:** Craig keeps the sequence of acts as real, the week's clock as dress – yet the Sabbath needs a real week (Exodus 20:11)
 
 ---
 
 ## Mytho-History – Polishing: Genesis 2
 
-![](pics/TreeDryLush.jpg style="float: right; width: 10rem")
+![](pics/TreeDryLush.jpg style="float: right; width: 7rem")
 
 * **A rainless Earth "fantastic" (Craig)?** Genesis 2's opening snapshot: "a mist went up" (2:6) – not a forever climate
+  * Hebrew *'ed* can be a spring or rising groundwater – water without end
   * After the Fall the ground is cursed (Genesis 3:17–19); rain can now be too much or too little
-* **Genesis 1 and 2 inconsistent?** Genesis 2 **zooms in on day 6**: a garden, a man, a naming, a woman – a close-up, not a second order
-* **Plants (2:5):** "shrub and grain of the field = cultivated plants" is too clever by half (Craig) – but 2:5 states conditions (no rain, no tiller), not causes: the garden is planted for the man (2:8)
+* **Genesis 1 and 2 inconsistent?** Genesis 2 **zooms in on day 6** – a close-up, not a second order
+* **Plants (2:5):** "cultivated plants" is too clever by half (Craig) – but 2:5 states conditions (no rain, no tiller), not causes
 * **Animals (2:19):** "formed" can be pluperfect (NIV "had formed"); only beasts of the field and birds are brought to be named
 
 ---
@@ -929,7 +930,7 @@
 ![](pics/TreeWorksAsCreated.jpg style="float: right; width: 7rem")
 
 * The fruit are not miraculous – they work "even contrary to God's will" (Craig) → then a **created** property, like bread nourishing or hemlock killing; God's command opposed the eating, not the tree's working
-* The knowledge of good and evil came from the **act** of disobedience, not from chemistry (Genesis 3:7)
+* The knowledge of good and evil came from the **act** of disobedience, not from chemistry – a chain told across Genesis 3: disobedience, eyes opened, fear of God, shame (3:7–10)
 * God guards the tree of life because it is real and works (Genesis 3:22–24) – and it returns "for the healing of the nations" (Revelation 22:2)
 * A real tree of life is **no harder** for the Creator than a real Adam
 
@@ -950,6 +951,7 @@
 ![](pics/SerpentUsedNotMiracle.jpg style="float: right; width: 7rem")
 
 * **The talking serpent:** a miracle here would make God "the author of the Fall" (Craig) – but a creature used by a fallen creature is no miracle of God (compare Judas, John 13:27)
+  * And Balaam's donkey spoke by God's own miracle (Numbers 22:28) – Scripture does not treat a talking animal as "palpably false"
 * Deciding what God may have done by what seems plausible is **concordism in reverse** – modern plausibility read into the text
 * Genre is found from the text: Genesis 1–11 uses the same narrative form as Genesis 12–50
 * <span class="keep"></span>Keep the addition: **the figurative layer – and the genealogical anchor**
@@ -1005,7 +1007,7 @@
 * **Structure:** forming and filling (Framework)
 * **Purpose:** the cosmos as God's temple (Walton)
 * **Polemic:** God alone, against the myths (Miller and Soden)
-* **Figure:** the trees, the rib, the days carry meaning – every figure with its referent
+* **Figure:** trees, rib, days carry meaning – each with its referent (Mytho-History)
 * **Moral:** the Sabbath pattern
 * **Also kept:** the author meant days (Literal Naive), a first state (Gap), real days of divine action (Day-Gap), sequence (Day-Age), revelation (Revelation-Day)
 * The whole outshines its facets – **one artful text**; facets add **meaning**, they never change the **age**
@@ -1052,7 +1054,7 @@
 * Every figure has a **referent** – "figurative" never means "did not happen"
 * The six days ground **our week**: work six, rest one – worship the Creator every Sunday
 * Death is an **enemy** from the fall, not a tool of creation – and Christ has defeated it
-* Genesis is the foundation of the gospel: a real Adam needs a real Last Adam
+* Genesis is the foundation of the gospel: a real Last Adam implies a real first Adam (1 Corinthians 15:45)
 * We see facets now, more in heaven (1 Corinthians 13:12) – don't let the fine print crowd out **living** the gospel
 
 ---
