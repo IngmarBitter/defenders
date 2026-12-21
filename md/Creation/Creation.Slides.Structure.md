@@ -42,11 +42,11 @@ Craig treats all three topics under the Doctrine of Creation – how God relates
 |---|-----------------|-------|--------------|
 | 1 | Creation out of Nothing | 10.1 | Craig Creation 1–9; Series2.8; Kalam deck |
 | 2 | The Days of Genesis | 10.2 | Craig Excursus 1–21, Man 12–14; Series2.9.*; Ingmar/Day-Age files, HughRoss review; Sources/Genesis; CSC 2011 RefutingCompromise, GenesisMissingPiece; GodScience Course.01; GenesisInterpretations diagram |
-| 3 | Physics: Beginning, Design, and Starlight | 10.3 | Sources/Physics; GodScience Course.10, Topic.AstronomyAndTheBible; Kalam + FineTuning links |
+| 3 | Physics: Beginning, Design, and Starlight | 10.3 | Sources/Physics; GodScience Course.10, Topic.AstronomyAndTheBible (+ LessonPlan); Ingmar/DoesScienceRefuteGod; Sources/Physics Davies (secular witness), Stenger (opposing view); Sources/General CMI.SkepticsVsCreationists; Kalam + FineTuning links |
 | 4 | Geology: The Flood, Fossils, and the Age of the Earth | 10.4 | GodScience Course.06, 07, 12, Topic.DatingFossilsAndRocks, Topic.FossilRecord; CSC 2017 FloodTalk; Ingmar/NoahsFlood |
-| 5 | Chemistry: The Origin of Life | 10.5 | Craig Excursus 24–26; Sources/Chemistry; GodScience Course.09, InformationBrickWall, Topic.OriginOfLife (+ Don Wallar); CSC 2017 OriginOfLife |
-| 6 | Biology: Mutations, Design, and Common Ancestry | 10.6 | Craig Excursus 27–30; Sources/Biology; GodScience Course.02–05, Lesson.6.MacroEvolution; CSC 2011 IncredibleDesignInNature, GreatestHoaxOnEarth |
-| 7 | The Origin of Man | 10.7 | Craig Man 15–19; GodScience Course.08, Topic.OriginOfMan, Topic.FactsAboutApemen; CMI chimp-DNA |
+| 5 | Chemistry: The Origin of Life | 10.5 | Craig Excursus 24–26; Sources/Chemistry; GodScience Course.09, InformationBrickWall, Topic.OriginOfLife (+ Don Wallar); CSC 2017 OriginOfLife; Sources/General CMI.SkepticsVsCreationists |
+| 6 | Biology: Mutations, Design, and Common Ancestry | 10.6 | Craig Excursus 27–30; Sources/Biology; GodScience Course.02–05, Lesson.6.MacroEvolution; CSC 2011 IncredibleDesignInNature, GreatestHoaxOnEarth; Ingmar/TheFlagellum; Sources/General CMI.SkepticsVsCreationists |
+| 7 | The Origin of Man | 10.7 | Craig Man 15–19; GodScience Course.08, Topic.OriginOfMan, Topic.FactsAboutApemen; CMI chimp-DNA; Sources/Biology Science.RelativeDifferencesTheMythOf1Percent |
 | 8 | Providence: God's Decree and Human Freedom | 10.8 | Craig Creation 10–12; Craig.Salvation 01–05, 18–21 (Series 3); Molinism deck (`md/Molinism/`); Notes/Providence (Calvinism folder: TULIP decks, free will, foreknowledge) |
 | 9 | Miracles: Does Science Rule Them Out? | 10.9 | Craig Creation 13–18; GodScience Course.11 |
 | 10 | The Invisible Creation: Angels and Demons | 10.10 | Craig Creation 19–24; Ingmar/SatansOriginAndMission |

@@ -17,10 +17,18 @@ External reference articles for reconciling Genesis with science. Stance: YEC = 
 | [AiG.AreTheGenesisGenealogiesMostlyGaps](Genesis/AiG.AreTheGenesisGenealogiesMostlyGaps.md) | YEC | The Genesis 5 and 11 "chronogenealogies" allow no missing years, only (at most) missing names. |
 | [AiG.YoungEarthCreationistViewSummarizedAndDefended](Genesis/AiG.YoungEarthCreationistViewSummarizedAndDefended.md) | YEC | Compact overview of YEC exegesis and why old-earth views compromise Scripture. |
 
+## General
+
+| File | Stance | Description |
+|---|---|---|
+| [CMI.SkepticsVsCreationists](General/CMI.SkepticsVsCreationists.md) | YEC vs Atheist | Written debate hosted by the Sydney Morning Herald: CMI scientists vs the Australian Skeptics on six-day creation vs evolution (CMI booklet, 2006). |
+
 ## Physics
 
 | File | Stance | Description |
 |---|---|---|
+| [Davies.TheNatureOfTheLawsOfPhysics](Physics/Davies.TheNatureOfTheLawsOfPhysics.md) | Secular | Davies: the bio-friendly laws look like "a put-up job"; the multiverse and a unique final theory both fail to explain it. |
+| [Stenger.IsTheUniverseFineTunedForUs](Physics/Stenger.IsTheUniverseFineTunedForUs.md) | Atheist | Opposing view: fine-tuning as a God-of-the-gaps argument; random-constant universes, quintessence, multiverse. |
 | [RTB.WhatAreTheDaysOfCreation](Physics/RTB.WhatAreTheDaysOfCreation.md) | OEC | Opposing view: day-age reading of Genesis 1 in concord with an old universe. |
 | [RTB.OvercomingObjectionsToTheBigBangCreationModel](Physics/RTB.OvercomingObjectionsToTheBigBangCreationModel.md) | OEC | Opposing view: the Big Bang as biblical creation; answers YEC objections. |
 | [RF.TheKalamCosmologicalArgument](Physics/RF.TheKalamCosmologicalArgument.md) | OEC | Philosophical and scientific case that the universe began to exist and so has a transcendent cause. |
@@ -47,6 +55,7 @@ External reference articles for reconciling Genesis with science. Stance: YEC = 
 | [DI.SignsOfDesperationSignatureInTheCell](Biology/DI.SignsOfDesperationSignatureInTheCell.md) | ID | Summary of Meyer's Signature in the Cell and why early critiques miss its argument. |
 | [DI.APrecisOfDarwinsDoubt](Biology/DI.APrecisOfDarwinsDoubt.md) | ID | Summary of Meyer's Darwin's Doubt: the Cambrian explosion and the origin of information. |
 | [CMI.AreChimps98PercentSimilarToHumans](Biology/CMI.AreChimps98PercentSimilarToHumans.md) | YEC | Literature review showing the 98-99% chimp-human DNA similarity claim is overstated. |
+| [Science.RelativeDifferencesTheMythOf1Percent](Biology/Science.RelativeDifferencesTheMythOf1Percent.md) | Secular | Science news focus (2007): human-chimp difference is 1.23% substitutions, about 3% indels, 6.4% gene copy number, 17.4% cortex network links. |
 | [STR.NaturalismBumpingIntoReality](Biology/STR.NaturalismBumpingIntoReality.md) | ID | Why naturalism cannot explain existence, evil and morality, or consciousness and the self. |
 | [BioLogos.WhatIsEvolutionaryCreation](Biology/BioLogos.WhatIsEvolutionaryCreation.md) | TE | Opposing view: BioLogos defines evolutionary creation and its commitments. |
 | [BioLogos.HowCouldHumansHaveEvolvedAndStillBeInTheImageOfGod](Biology/BioLogos.HowCouldHumansHaveEvolvedAndStillBeInTheImageOfGod.md) | TE | Opposing view: the image of God understood as capacities, relationship, and commission, compatible with human evolution. |
