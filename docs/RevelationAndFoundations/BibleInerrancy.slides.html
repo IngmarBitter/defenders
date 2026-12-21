@@ -186,6 +186,7 @@ Ingmar Bitter, PhD
   6. Infallibility
   7. Inerrancy
      * Nothing else depends on it
+     * The resurrection case stands without it (Pannenberg) – Ehrman fell by putting inerrancy at the center
      * => Christianity is not lost IF inerrancy is lost, but is it?
 
 ---
@@ -215,6 +216,19 @@ Ingmar Bitter, PhD
 * Redaction
   * For emphasis on remainder
 * These techniques are the reason for most apparent inconsistencies within the Bible
+
+---
+
+## Hermeneutics: Oral Performance
+
+* The Gospels: different **performances** of one oral story, not layers of edits (James Dunn, *Jesus Remembered*)
+  * Fixed: the central idea and the key saying
+  * Fluid: the surrounding details
+* Like retelling a joke:
+  * "How many Arminians does it take to change a light bulb? Just one – but the bulb has to **really want** to change"
+  * "Only one – but the light bulb must **freely choose** to be changed"
+* The punch line idea stays, the wording shifts – so in the Gospels: "You are the Christ" (Mark 8:29), "the Christ of God" (Luke 9:20)
+* Learn from the text what inerrancy means – don't impose our standard (Craig)
 
 ---
 
@@ -426,7 +440,9 @@ Ingmar Bitter, PhD
 
 ---
 
-[ingmarbitter.github.io/defenders/RevelationAndFoundations/BiblicalInerrancy.slides.html](https://ingmarbitter.github.io/defenders/RevelationAndFoundations/BiblicalInerrancy.slides.html)
+[Return to Class Overview](../CreeksideDefenders.html)
+
+[ingmarbitter.github.io/defenders/RevelationAndFoundations/BibleInerrancy.slides.html](https://ingmarbitter.github.io/defenders/RevelationAndFoundations/BibleInerrancy.slides.html)
 
 [TinyUrl.com/CreeksideDefenders](../CreeksideDefenders.html)
 
