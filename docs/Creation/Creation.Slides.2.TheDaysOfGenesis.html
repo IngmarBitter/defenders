@@ -844,7 +844,7 @@
 
 * Objection: the "Egyptian myth" is a mosaic of 2,000 years of inscriptions – no one story for Moses to answer
 * Objection: "parallelomania": Genesis is the true account – so Egypt's is the **copy**, not the source
-* Objection: Genesis has neither **theogony** (how the gods were born) nor **theomachy** (war among the gods)
+* Objection: Genesis lacks the myths' core – no **theogony** (gods born), no **theomachy** (gods at war) – so it is no recast of them
 * Objection: a polemic against false stories **works only if the true story is true**
 * Objection: "myth instead of history" removes the historical Adam too (slide 82)
 * <span class="keep"></span>Keep the addition: **polemic – Genesis answers the ancient Near Eastern myths**
@@ -861,6 +861,7 @@
 * Real people and events "clothed in the metaphorical language of myth" – blended like **coffee and cream**, not sortable like marbles in a bag: which parts are which cannot be told apart
 * Adam and his sin are **historical** (Romans 5) – affirmed firmly
   * Adam and Eve about **750,000+ years** ago – *Homo heidelbergensis*
+* The days: **figurative dress** – the sequence of acts real, the 24-hour clock not
 * Proponents: William Lane Craig, *In Quest of the Historical Adam* (2021) · Rank: evangelical 5, all Christians 6
 
 ---
@@ -872,7 +873,7 @@
 * Genesis 1–11 shares with the myths their **themes and etiological motifs** – present realities explained by primeval events
 * Figurative language is **true without being literal**: "It's raining cats and dogs"
 * Myths are **plastic** (they vary between tellers) and **flexible** (they change over time) – so their societies did not take them literalistically
-* Some features seem "palpably false" if literal: a talking snake, fruit that gives knowledge, a rainless earth watered by a mist
+* Some features seem "palpably false" if literal: a talking snake, fruit that gives knowledge, a rainless earth watered by a mist – and lifespans near 1,000 years
 * So: real history in the figurative dress of myth – now we test whether the dress removes the referents
 
 ---
@@ -884,6 +885,7 @@
 * It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
 * The **genealogies anchor** the history – real people who lived and died
 * Its central truths are ours too (slide 84)
+* Coffee and cream: we keep the **blend**, not the blur – every figure still has its referent (slide 28)
 * The **closest rival** to the diamond
 
 ---
@@ -920,6 +922,7 @@
 
 * Add up the years and Noah is alive when Abraham is born; Shem outlives Abraham – "seems crazy" (Craig)
 * That is exactly what Ussher's chart shows, and nothing in the text objects – incredulity, not exegesis
+* Lifespans fall in a smooth curve after the Flood – genetic damage accumulating, not invention (Sanford)
 * Counted years with fathers' ages are chronicle style, not myth – even Jacobsen marks numbers as the historian's interest
 * The 10 + 10 symmetry (Sarna) is the author's arrangement of real names – Jude 14 still counts Enoch "the seventh from Adam"
 
@@ -1038,11 +1041,11 @@
 
 * Affirm **the facet they see** before showing what is cut
   * Framework: "Yes, the structure is beautiful – and it is history"
-  * Walton: "Yes, God had a purpose – and He also made the things"
-  * Ross: "Yes, God made in order – and in days"
-  * Craig: "Yes, the figures carry meaning – and they point to real events"
+  * Functional Creation: "Yes, God had a purpose – and He also made the things"
+  * Day-Age: "Yes, God made in order – and in days"
+  * Mytho-History: "Yes, the figures carry meaning – and they point to real events"
 * They are brothers and sisters; this is not a gospel issue to settle first
-* Avoid starting here with non-Christians – start with Christ
+* Avoid starting here with non-Christians – start with Christ; but be ready when they raise it (the science decks)
 
 ---
 
@@ -1067,7 +1070,7 @@
 * **William Lane Craig**, *Defenders 4: Excursus on Creation*, Parts 1–21, and *Doctrine of Man*, Parts 12–14
   * Full notes: https://www.reasonablefaith.org/podcasts/defenders-podcast-series-4
 * **Creation Ministries International (CMI)**: **Calvin Smith**, *Genesis: The Missing Piece of the Puzzle* (2015), the two towers; **Sarfati**; with **AiG** and **ICR** articles
-* **Ross**, **Walton**, **Blocher**, **Kline**, **Irons**, **Lennox**, **Miller and Soden** – the views; **Barr** – the hostile witness; with **von Rad**, **Pannenberg**, **Chalmers**, **Scofield**, **Pember**, **Dundes**, **Jacobsen**, **Wenham**, **Sarna**
+* **Ross**, **Walton**, **Blocher**, **Kline**, **Irons**, **Lennox**, **Miller and Soden** – the views; **Barr** – the hostile witness; with **von Rad**, **Pannenberg**, **Chalmers**, **Scofield**, **Pember**, **Dundes**, **Sanford**, **Jacobsen**, **Wenham**, **Sarna**
 * **Aquinas**, **Augustine** – the reading rules; **Davis Young** – the method
 
 ---
