@@ -956,7 +956,7 @@
 
 ![](pics/TreeWorksAsCreated.jpg style="float: right; width: 7rem")
 
-* The fruit are not miraculous – they work "even contrary to God's will" (Craig) → then a **created** property, like bread nourishing or hemlock killing; God's command opposed the eating, not the tree's working
+* The fruit work by a **created** property, not a miracle, like bread nourishing or hemlock killing; God's command opposed the eating, not the tree's working
 * The knowledge of good and evil came from the **act** of disobedience, not from chemistry – a chain told across Genesis 3: disobedience, eyes opened, fear of God, shame (3:7–10)
 * God guards the tree of life because it is real and works (Genesis 3:22–24) – and it returns "for the healing of the nations" (Revelation 22:2)
 * A real tree of life is **no harder** for the Creator than a real Adam
