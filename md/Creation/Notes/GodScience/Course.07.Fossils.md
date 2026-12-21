@@ -1,6 +1,6 @@
 # Fossils
 
-Source: `C:/_/me/bible/GodScience/7Fossils.pptx` (18 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/7Fossils.pptx` (18 slides; text and speaker notes extracted)
 
 
 ## Slide 1

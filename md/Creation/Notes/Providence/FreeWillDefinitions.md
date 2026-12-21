@@ -1,6 +1,6 @@
 # Free Will Definitions
 
-Source: `C:/_/me/bible/Calvinism/FreeWillDefinitions.pptx` (10 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Theology/Calvinism/FreeWillDefinitions.pptx` (10 slides; text and speaker notes extracted)
 
 
 ## Slide 1

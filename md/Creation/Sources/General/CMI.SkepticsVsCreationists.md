@@ -1,6 +1,6 @@
 # Skeptics vs Creationists: A Formal Debate
 
-Source: skeptics_vs_creationists.pdf (CMI booklet of a written debate on the Sydney Morning Herald Webdiary, June 2005)
+Source: Apologetics/skeptics_vs_creationists.pdf (CMI booklet of a written debate on the Sydney Morning Herald Webdiary, June 2005)
 Author: Creation Ministries International (Don Batten, Jonathan Sarfati, Tasman Walker, Carl Wieland) vs Australian Skeptics (Paul Willis, Alex Ritchie, Ken Smith; edited by Peter Bowditch)
 Date: 2006 (debate posted June 13-19, 2005)
 Stance: YEC vs Atheist (opposing view)

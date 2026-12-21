@@ -1,6 +1,6 @@
 # How Can Someone Believe in Both Science and Faith?
 
-Source: `C:/_/me/bible/How can Someone believe in both Science and Faith.pptx` (43 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/How can Someone believe in both Science and Faith.pptx` (43 slides; text and speaker notes extracted)
 
 
 ## Slide 1

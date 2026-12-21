@@ -1,6 +1,6 @@
 # Unconditional Election
 
-Source: `C:/_/me/bible/Calvinism/UnconditionalElection.pptx` (18 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Theology/Calvinism/UnconditionalElection.pptx` (18 slides; text and speaker notes extracted)
 
 
 ## Slide 1

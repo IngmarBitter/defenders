@@ -10,13 +10,13 @@ Source material and planning for the "Doctrine of Creation vs Evolutionism" slid
 | `Sources/` | External articles – YEC and ID (CMI, AiG, ICR, Discovery Institute, STR) plus opposing views (RTB, BioLogos), in `General/`, `Genesis/`, `Physics/`, `Chemistry/`, `Biology/`. See [Sources/README.md](Sources/README.md) |
 | `Notes/Series2/` | Ingmar's notes and outlines from teaching Craig's Defenders Series 2 (docx → md, with `media/`) |
 | `Notes/GodScience/` | Ingmar's "God vs/via Science" course (`Course.00-12`), the 2004 "God and Science" lessons (`Lesson.1-9`), and single-topic decks (`Topic.*`) |
-| `Notes/Providence/` | Ingmar's TULIP decks and notes from `C:/_/me/bible/Calvinism` (election, limited atonement, irresistible grace, perseverance, free will, infant salvation, foreknowledge), plus total depravity, predestination, election, middle knowledge, and eternal security write-ups |
+| `Notes/Providence/` | Ingmar's TULIP decks and notes from `C:/_/me/bible/Theology/Calvinism` (election, limited atonement, irresistible grace, perseverance, free will, infant salvation, foreknowledge), plus total depravity, predestination, election, middle knowledge, and eternal security write-ups |
 | `Notes/CreationSuperConference/` | Talks from the 2011 and 2017 Creation Super Conferences |
 | `Notes/Ingmar/` | Ingmar's own write-ups (Hugh Ross review, Day-Age questions, Noah's Flood, Satan's origin, science and faith, the "Does Science Refute God?" debate, the flagellum) |
 | `Notes/Talks/` | Other speakers (Calvin Smith, David Garcia) |
-| `Notes/Pptx/` | Decks from `C:/_/me/bible/PPTX` |
+| `Notes/Pptx/` | Decks from `C:/_/me/bible/Apologetics/PPTX` |
 
-The originals of all converted notes remain in `C:/_/me/bible/Defenders`, `C:/_/me/bible/GodScience`, `C:/_/me/bible/PPTX`, and `C:/_/me/bible/Creation Super Conference`.
+The originals of all converted notes remain in `C:/_/me/bible/Defenders`, `C:/_/me/bible/Apologetics/GodScience`, `C:/_/me/bible/Apologetics/PPTX`, and `C:/_/me/bible/Apologetics/Creation Super Conference`.
 
 ## Genesis Interpretations Chart
 

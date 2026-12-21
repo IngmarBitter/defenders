@@ -1,6 +1,6 @@
 # Free Will
 
-Source: `C:/_/me/bible/Calvinism/FreeWill.pptx` (40 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Theology/Calvinism/FreeWill.pptx` (40 slides; text and speaker notes extracted)
 
 
 ## Slide 1

@@ -1,6 +1,6 @@
 # The Flood and the Ice Age
 
-Source: `C:/_/me/bible/GodScience/12FloodAndIceAge.pptx` (12 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/12FloodAndIceAge.pptx` (12 slides; text and speaker notes extracted)
 
 
 ## Slide 1

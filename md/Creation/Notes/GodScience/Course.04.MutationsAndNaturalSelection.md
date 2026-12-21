@@ -1,6 +1,6 @@
 # Mutations and Natural Selection
 
-Source: `C:/_/me/bible/GodScience/4MutationsAndNaturalSelection.pptx` (24 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/4MutationsAndNaturalSelection.pptx` (24 slides; text and speaker notes extracted)
 
 
 ## Slide 1

@@ -1,6 +1,6 @@
 # The First Cell
 
-Source: `C:/_/me/bible/GodScience/9firstCell.pptx` (13 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/9firstCell.pptx` (13 slides; text and speaker notes extracted)
 
 
 ## Slide 1

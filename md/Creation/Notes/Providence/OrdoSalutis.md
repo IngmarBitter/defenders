@@ -1,6 +1,6 @@
 # The Ordo Salutis
 
-Source: `C:/_/me/bible/Calvinism/OrdoSalutis.pdf` (text extracted; third-party article)
+Source: `C:/_/me/bible/Theology/Calvinism/OrdoSalutis.pdf` (text extracted; third-party article)
 
 THE ORDO SALUTIS
 

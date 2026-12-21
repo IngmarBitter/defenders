@@ -1,6 +1,6 @@
 # Limited Atonement
 
-Source: `C:/_/me/bible/Calvinism/LimitedAtonement.pptx` (12 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Theology/Calvinism/LimitedAtonement.pptx` (12 slides; text and speaker notes extracted)
 
 
 ## Slide 1

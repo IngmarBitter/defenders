@@ -1,6 +1,6 @@
 # Naturalistic World View and Definitions
 
-Source: `C:/_/me/bible/GodScience/2NaturalisticWorldViewAndDefinitions.pptx` (25 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/2NaturalisticWorldViewAndDefinitions.pptx` (25 slides; text and speaker notes extracted)
 
 
 ## Slide 1

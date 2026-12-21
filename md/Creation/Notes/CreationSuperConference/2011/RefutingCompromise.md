@@ -1,6 +1,6 @@
 # Refuting Compromise (CSC 2011)
 
-Source: `C:/_/me/bible/Creation Super Conference/2011/Refuting Compromise.pptx` (134 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/Creation Super Conference/2011/Refuting Compromise.pptx` (134 slides; text and speaker notes extracted)
 
 
 ## Slide 1

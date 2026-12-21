@@ -1,6 +1,6 @@
 # The Age of the Earth
 
-Source: `C:/_/me/bible/GodScience/6TheAgeOfTheEarth.pptx` (97 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/6TheAgeOfTheEarth.pptx` (97 slides; text and speaker notes extracted)
 
 
 ## Slide 1

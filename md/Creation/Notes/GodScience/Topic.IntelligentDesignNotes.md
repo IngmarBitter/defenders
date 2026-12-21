@@ -1,6 +1,6 @@
 # Intelligent Design Notes
 
-Source: `C:/_/me/bible/GodScience/Intellegent Design notes2.doc` (text extracted from legacy .doc)
+Source: `C:/_/me/bible/Apologetics/GodScience/Intellegent Design notes2.doc` (text extracted from legacy .doc)
 
 Creation…Evolution….Intelligent Design….OR…Allah the Designer and Creator
 

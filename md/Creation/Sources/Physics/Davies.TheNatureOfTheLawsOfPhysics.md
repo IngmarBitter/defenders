@@ -1,6 +1,6 @@
 # The Nature of the Laws of Physics and Their Mysterious Bio-Friendliness
 
-Source: research_laws_physics.pdf
+Source: Apologetics/research_laws_physics.pdf
 Author: Paul Davies (The Beyond Center for Fundamental Concepts in Science, Arizona State University)
 Date: c. 2006
 Stance: Secular

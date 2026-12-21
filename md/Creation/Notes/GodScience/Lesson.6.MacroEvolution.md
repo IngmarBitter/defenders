@@ -1,6 +1,6 @@
 # God and Science Lesson 6: Macro-Evolution
 
-Source: `C:/_/me/bible/GodScience/GodScienceLesson6MacroEvolution.doc` (text extracted from legacy .doc)
+Source: `C:/_/me/bible/Apologetics/GodScience/GodScienceLesson6MacroEvolution.doc` (text extracted from legacy .doc)
 
 MacroEvolution
 

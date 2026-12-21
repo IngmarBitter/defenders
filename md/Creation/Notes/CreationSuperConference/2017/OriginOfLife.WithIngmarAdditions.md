@@ -1,6 +1,6 @@
 # Origin of Life, with additions by Ingmar (CSC 2017)
 
-Source: `C:/_/me/bible/Creation Super Conference/2017/Origin of life with addidions from Ingmarl.pptx` (88 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/Creation Super Conference/2017/Origin of life with addidions from Ingmarl.pptx` (88 slides; text and speaker notes extracted)
 
 
 ## Slide 1

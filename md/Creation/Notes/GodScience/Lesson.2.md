@@ -1,6 +1,6 @@
 # God and Science Lesson 2 (2004 series)
 
-Source: `C:/_/me/bible/GodScience/GodScienceLesson2.doc` (text extracted from legacy .doc)
+Source: `C:/_/me/bible/Apologetics/GodScience/GodScienceLesson2.doc` (text extracted from legacy .doc)
 
 Has Science Disproved the Bible?
 

@@ -1,6 +1,6 @@
 # Monkeys and Humans
 
-Source: `C:/_/me/bible/GodScience/8MonkeysAndHumans.pptx` (17 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/8MonkeysAndHumans.pptx` (17 slides; text and speaker notes extracted)
 
 
 ## Slide 1

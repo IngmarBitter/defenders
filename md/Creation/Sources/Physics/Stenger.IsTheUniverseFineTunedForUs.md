@@ -1,6 +1,6 @@
 # Is the Universe Fine-Tuned for Us?
 
-Source: GodScience/FineTune.pdf
+Source: Apologetics/GodScience/FineTune.pdf
 Author: Victor J. Stenger
 Date: c. 2003
 Stance: Atheist (opposing view)

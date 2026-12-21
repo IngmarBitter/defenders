@@ -1,6 +1,6 @@
 # Arguments for Design from Physics and Chemistry
 
-Source: `C:/_/me/bible/Arguments for Design from Physics and Chemistry.pptx` (41 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/Arguments for Design from Physics and Chemistry.pptx` (41 slides; text and speaker notes extracted)
 
 
 ## Slide 1

@@ -1,6 +1,6 @@
 # Does Science Refute God? – Debate
 
-Source: Debates/Does Science Refute God.docx
+Source: Apologetics/Debates/Does Science Refute God.docx
 
 ## Key points
 

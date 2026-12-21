@@ -1,6 +1,6 @@
 # Miracles
 
-Source: `C:/_/me/bible/GodScience/11Miracles.pptx` (3 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/11Miracles.pptx` (3 slides; text and speaker notes extracted)
 
 
 ## Slide 1

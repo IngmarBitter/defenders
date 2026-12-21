@@ -1,6 +1,6 @@
 # The Flagellum
 
-Source: truth/FlagellumWebLayout.docx
+Source: Apologetics/truth/FlagellumWebLayout.docx
 
 ## Key points
 

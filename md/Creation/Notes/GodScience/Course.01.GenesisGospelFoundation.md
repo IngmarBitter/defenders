@@ -1,6 +1,6 @@
 # Genesis: Gospel Foundation
 
-Source: `C:/_/me/bible/GodScience/1GenesisGospelFoundation.pptx` (42 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/1GenesisGospelFoundation.pptx` (42 slides; text and speaker notes extracted)
 
 
 ## Slide 1

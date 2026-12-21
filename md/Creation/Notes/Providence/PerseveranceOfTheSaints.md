@@ -1,6 +1,6 @@
 # Perseverance Of The Saints
 
-Source: `C:/_/me/bible/Calvinism/PerseveranceOfTheSaints.pptx` (31 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Theology/Calvinism/PerseveranceOfTheSaints.pptx` (31 slides; text and speaker notes extracted)
 
 
 ## Slide 1

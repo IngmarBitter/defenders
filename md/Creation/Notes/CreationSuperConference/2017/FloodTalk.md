@@ -1,6 +1,6 @@
 # The Flood (CSC 2017)
 
-Source: `C:/_/me/bible/Creation Super Conference/2017/Flood talk.pptx` (117 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/Creation Super Conference/2017/Flood talk.pptx` (117 slides; text and speaker notes extracted)
 
 
 ## Slide 1

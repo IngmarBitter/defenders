@@ -1,6 +1,6 @@
 # Flat Earth Refuted (CSC 2017)
 
-Source: `C:/_/me/bible/Creation Super Conference/2017/Flat earth refuted.pptx` (23 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/Creation Super Conference/2017/Flat earth refuted.pptx` (23 slides; text and speaker notes extracted)
 
 
 ## Slide 1

@@ -1,6 +1,6 @@
 # Infant Salvation
 
-Source: `C:/_/me/bible/Calvinism/InfantSalvation.pptx` (23 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Theology/Calvinism/InfantSalvation.pptx` (23 slides; text and speaker notes extracted)
 
 
 ## Slide 1

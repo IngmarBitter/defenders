@@ -1,6 +1,6 @@
 # Physics: Big Bang, Kalam, Fine-Tuning
 
-Source: `C:/_/me/bible/GodScience/10PhysicsBigBangKalamFineTuning.pptx` (107 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/10PhysicsBigBangKalamFineTuning.pptx` (107 slides; text and speaker notes extracted)
 
 
 ## Slide 1

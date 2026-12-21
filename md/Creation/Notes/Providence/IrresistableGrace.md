@@ -1,6 +1,6 @@
 # Irresistable Grace
 
-Source: `C:/_/me/bible/Calvinism/IrresistableGrace.pptx` (13 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Theology/Calvinism/IrresistableGrace.pptx` (13 slides; text and speaker notes extracted)
 
 
 ## Slide 1

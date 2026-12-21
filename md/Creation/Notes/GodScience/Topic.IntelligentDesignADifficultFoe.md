@@ -1,6 +1,6 @@
 # Intelligent Design: A Difficult Foe
 
-Source: `C:/_/me/bible/GodScience/Intelligent design a difficult foe.doc` (text extracted from legacy .doc)
+Source: `C:/_/me/bible/Apologetics/GodScience/Intelligent design a difficult foe.doc` (text extracted from legacy .doc)
 
 Intelligent design a difficult foe	
 

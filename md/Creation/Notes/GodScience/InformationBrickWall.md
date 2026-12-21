@@ -1,6 +1,6 @@
 # The Information Brick Wall
 
-Source: `C:/_/me/bible/GodScience/InformationBrickWall.pptx` (26 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/InformationBrickWall.pptx` (26 slides; text and speaker notes extracted)
 
 
 ## Slide 1

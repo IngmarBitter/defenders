@@ -1,6 +1,6 @@
 # Astronomy and the Bible – DVD Lesson Plan
 
-Source: AstronomyAndBible_MR.pdf
+Source: Apologetics/GodScience/AstronomyAndBible_MR.pdf
 
 ## Key points
 

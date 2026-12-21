@@ -1,6 +1,6 @@
 # God vs/via Science (course overview)
 
-Source: `C:/_/me/bible/GodScience/0GodVsViaScience.pptx` (13 slides; text and speaker notes extracted)
+Source: `C:/_/me/bible/Apologetics/GodScience/0GodVsViaScience.pptx` (13 slides; text and speaker notes extracted)
 
 
 ## Slide 1

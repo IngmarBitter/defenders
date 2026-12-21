@@ -1,6 +1,6 @@
 # David Garcia: Creationism, IDism, Darwinism (Friday Talks 3)
 
-Source: `C:/_/me/bible/DavidGarcia/Friday Talks 3 - Creationsim-IDism-Darwinism-A4.doc` (text extracted from legacy .doc)
+Source: `C:/_/me/bible/Apologetics/DavidGarcia/Friday Talks 3 - Creationsim-IDism-Darwinism-A4.doc` (text extracted from legacy .doc)
 
 FRIDAY  TALKS  –  SALA  QUETZAL
 
