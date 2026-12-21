@@ -320,7 +320,7 @@
 * Eisegesis and concordism are cut: the rough surface imposed from outside
 * **(T2) Compatibility:** a facet must stand **alongside the historical timeline** the genre establishes (slide 26) – a view that must replace it cuts into the core
 * So every view is a rough stone: we find its facet and polish off the rest
-* Typical rough surface: "structure *instead of* sequence", "function *instead of* matter", "myth *instead of* history", "ages *instead of* days"
+* Typical rough surface – a **subtraction**: "no real sequence", "no material making", "no history", "no 24-hour days"
 * **(T3) Referent:** a figurative reading is **kept** if the history stays (next slides)
 
 ---
@@ -405,7 +405,7 @@
 * Ten views, one after another – for each:
   * **The view**, stated fairly, and its proponents
   * **Polishing** or **Cutting**: objections, replies, rebuttals – tested with T1–T3 and the texts
-  * Most views **add** a true facet (**keep**) and **subtract** or **replace** another (**cut**)
+  * Each view **adds** a true facet (**keep**) and **subtracts** another (**cut**)
 * **Rank** evangelical / all Christians: rough popularity estimates
 * Core first, closest rival last – the chart sorts by science, age, and reading, not by this order
 * Each view corrects an error in science or theology (slides 3–4) – we keep what is right and build the best of all
@@ -608,8 +608,8 @@
   * Any time before day 1 – no ruin, no fall of Satan, six literal days
 * Objection: the Masoretic accents and all ancient versions, Septuagint included, read 1:1 as a **complete sentence**
 * Objection to both: Exodus 20:11 – "in six days the LORD made the heavens and the earth": they are **inside** the six days
-* <span class="keep"></span>Keep: **Genesis 1:2 describes a real first state** – unformed and unfilled (see [Creation out of Nothing](Creation.Slides.1.CreationOutOfNothing.html))
-* Cut the replacement: **ages before day 1** – a pre-Adamic world, death, and a fallen Satan before "very good" (Genesis 1:31)
+* <span class="keep"></span>Keep the addition: **Genesis 1:2 describes a real first state** – unformed and unfilled (see [Creation out of Nothing](Creation.Slides.1.CreationOutOfNothing.html))
+* Cut the subtraction: **no "very good" world** – death and a fallen Satan before day 1 (Genesis 1:31)
 
 ---
 
@@ -633,8 +633,8 @@
     * Rebuttal: the numbers still count one week – "in six days" (Exodus 20:11); nothing in the text marks a gap
 * Objection: it does not even fit the fossil dates: birds (day 5) before land animals (day 6)
 * Objection: ages of developing life between the days imply death before "very good" (Genesis 1:31; slide 14)
-* <span class="keep"></span>Keep: **real days of divine action**
-* Cut the replacement: **ages inserted between the days**
+* <span class="keep"></span>Keep the addition: **real days of divine action**
+* Cut the subtraction: **no consecutive week** – ages inserted
 
 ---
 
@@ -663,8 +663,8 @@
 * Objection to fiat days: "and it was so" closes each command **within its day**
   * Reply: the command is spoken on the day; its fulfillment is reported in advance
     * Rebuttal: each command presupposes the last one fulfilled – "Let the earth bring forth" needs the dry land already there
-* <span class="keep"></span>Keep: **God revealed the account**
-* Cut the replacement: **days of telling instead of days of making**
+* <span class="keep"></span>Keep the addition: **God revealed the account**
+* Cut the subtraction: **no making in the six days** – only telling
 
 ---
 
@@ -749,8 +749,8 @@
   * Not from Adam to Joseph: every father's age is given
   * Not since Jesus. So between Joseph and Jesus?
   * Not Joseph to Jesus either: 430 years in Egypt (Exodus 12:40), the temple begun 480 years after the Exodus in about 966 BC (1 Kings 6:1) – Jacob's family entered Egypt about 1876 BC
-* <span class="keep"></span>Keep: **a real sequence of creative acts** – God really made, in order; God made man directly – no ape ancestry
-* Cut the replacement: **ages instead of days** – concordism
+* <span class="keep"></span>Keep the addition: **a real sequence of creative acts** – God really made, in order; God made man directly – no ape ancestry
+* Cut the subtraction: **no 24-hour days** – ages instead
 
 ---
 
@@ -895,22 +895,35 @@
 
 * It sees the **figurative layer** truly: anthropomorphisms, the trees, the rib, the days carry real meaning
 * The **genealogies anchor** the history – real people who lived and died
-* Its central truths are ours too (slide 84)
+* Its central truths are shared by every view that keeps a **historical Adam** (slide 84)
 * Coffee and cream: we keep the **blend**, not the blur – every figure still has its referent (slide 28)
 * The **closest rival** to the diamond
 
 ---
 
+## Mytho-History – Polishing: Craig's Case Answered
+
+![](pics/UssherBibleTimeline.jpg style="float: right; width: 9rem")
+
+* Craig: Genesis 1–11 shares the myths' **themes** (slide 71)
+  * Objection: shared **memory** of real events – the Flood above all; the myths distort what Genesis records
+* Craig: myths are **plastic and flexible**, so no one took them literally
+  * Objection: Genesis is not – one fixed text, copied with care, no rival versions in Israel
+* Craig: the genealogies are no timeline – Adam about **750,000+ years** ago
+  * Objection: the genealogies are **counted** – even Day-Age's 200,000 years did not fit (slide 61)
+
+---
+
 ## Mytho-History – Polishing: The Referents
 
-![](pics/EveReachingForFruit.jpg style="float: right; width: 10rem")
+![](pics/EveReachingForFruit.jpg style="float: right; width: 7rem")
 
-* Features read as figurative because they seem **"palpably false"** if literal (Craig) – but each has a referent:
-  * **Trees:** the tree of life returns, real, in Revelation 2:7; 22:2
-  * **Serpent:** "that serpent of old, called the Devil and Satan" (Revelation 12:9)
-  * **Cherubim:** real beings – in the tabernacle (Exodus 25), seen by Ezekiel (Ezekiel 1; 10)
-  * **God walking:** real closeness in a real place
-  * **Days:** Craig keeps the sequence of acts as real, the week's clock as dress – yet the Sabbath needs a real week (Exodus 20:11)
+* Features read as **figurative only**, because they seem **"palpably false"** if literal (Craig) – but each has a referent:
+  * **Fruit that gives life or knowledge?** The trees are placed, eaten from, guarded (Genesis 3:22–24) – objects in the story
+  * **A talking serpent?** Behind it "that serpent of old, called the Devil and Satan" (Revelation 12:9)
+  * **Cherubim with a flaming sword?** Real beings – in the tabernacle (Exodus 25), seen by Ezekiel (Ezekiel 1; 10)
+  * **God walking in the garden?** He also came and ate with Abraham (Genesis 18)
+  * **A world in six days?** Craig keeps the sequence, not the clock – yet the Sabbath needs a real week (Exodus 20:11)
 
 ---
 
@@ -919,8 +932,8 @@
 ![](pics/TreeDryLush.jpg style="float: right; width: 7rem")
 
 * **A rainless Earth "fantastic" (Craig)?** Genesis 2's opening snapshot: "a mist went up" (2:6) – not a forever climate
-  * Hebrew *'ed* can be a spring or rising groundwater – water without end
   * After the Fall the ground is cursed (Genesis 3:17–19); rain can now be too much or too little
+  * Hebrew *'ed* can be a spring or rising groundwater – water without end
 * **Genesis 1 and 2 inconsistent?** Genesis 2 **zooms in on day 6** – a close-up, not a second order
 * **Plants (2:5):** "cultivated plants" is too clever by half (Craig) – but 2:5 states conditions (no rain, no tiller), not causes
 * **Animals (2:19):** "formed" can be pluperfect (NIV "had formed"); only beasts of the field and birds are brought to be named
@@ -950,16 +963,6 @@
 
 ---
 
-## Mytho-History – Polishing: Craig's Arguments
-
-![](pics/UssherBibleTimeline.jpg style="float: right; width: 9rem")
-
-* **Shared themes with the myths?** Shared **memory** of real events – the Flood above all; the myths distort what Genesis records
-* **Myths are plastic and flexible?** Genesis is not: one fixed text, copied with care – no rival versions in Israel
-* **Adam 750,000+ years ago?** The genealogies are **counted** – even Day-Age's 200,000 years did not fit (slide 61)
-
----
-
 ## Mytho-History – Polishing: The Verdict
 
 ![](pics/SerpentUsedNotMiracle.jpg style="float: right; width: 7rem")
@@ -979,9 +982,9 @@
 
 * **YEC**: the historical core, kept whole – only over-reach polished off
 * **Literal Naive**: the author meant days – "limited science" cut
-* **Verse 1–2 Gap**: a real first state – a pre-Adamic world cut
-* **Day-Gap**: real days of divine action – inserted ages cut
-* **Revelation-Day**: God revealed it – days of telling cut
+* **Verse 1–2 Gap**: a real first state – "no 'very good' world" cut
+* **Day-Gap**: real days of divine action – "no consecutive week" cut
+* **Revelation-Day**: God revealed it – "no making in the six days" cut
 
 ---
 
@@ -989,10 +992,10 @@
 
 ![](pics/GenesisInterpretations.svg style="float: right; width: 15rem")
 
-* **Day-Age**: a real sequence of creative acts – ages for days cut
+* **Day-Age**: a real sequence of creative acts – "no 24-hour days" cut
 * **Literary Framework**: forming and filling – "no real sequence" cut
 * **Functional Creation**: purpose and function – "no material making" cut
-* **Creation Myth**: the polemic – "myth instead of history" cut
+* **Creation Myth**: the polemic – "no history" cut
 * **Mytho-History**: the figurative layer – "not as described" cut
 
 ---
