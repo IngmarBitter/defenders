@@ -421,8 +421,9 @@
 * Moses recorded **God's historically accurate account**, as God revealed it
 * **Yom with a number**: 359 times in the Old Testament outside Genesis 1 – always an ordinary day
 * **Yom with evening and morning**: always an ordinary day
-* Exodus 20:11: the same six days ground our work week – a pattern only ordinary days can set
-* Proponents: Henry Morris, Ken Ham, Jonathan Sarfati · Rank 1 / 1
+* Exodus 20:11: the six days ground our work week – only ordinary days can
+* Proponents: Henry Morris, Ken Ham, Jonathan Sarfati
+  * Rank: evangelical 1, all Christians 1
 
 ---
 
@@ -542,7 +543,8 @@
   * The account "is completely bound to the cosmological knowledge of its time" and means to convey it – a theology that used the science it had (von Rad)
   * It hears the text honestly: the author **meant ordinary days**
     * No professor of Hebrew "at any world-class university" doubts the writer meant six days "of 24 hours" – a hostile witness: James Barr, Oxford professor of Hebrew and no believer in Genesis (letter, 1984)
-* Proponents: Gerhard von Rad, Wolfhart Pannenberg · Rank: evangelical 10, all Christians 3
+* Proponents: Gerhard von Rad, Wolfhart Pannenberg
+  * Rank: evangelical 10, all Christians 3
 
 ---
 
@@ -569,7 +571,8 @@
   * **Billions of years** and a pre-Adamic world
   * The fall of Satan
   * A judgment ("Lucifer's flood") that left the earth ruined and empty – the gap reading of "without form and void"
-* Proponents: Thomas Chalmers (1814), Scofield Reference Bible (1909) · Rank: evangelical 6, all Christians 8
+* Proponents: Thomas Chalmers (1814), Scofield Reference Bible (1909)
+  * Rank: evangelical 6, all Christians 8
 
 ---
 
@@ -616,7 +619,8 @@
 
 * Six real 24-hour days of creative acts, **separated by long ages** in which things develop
   * Its strength: it takes the days seriously as days, and God's direct creative acts
-* Proponents: John Lennox, *Seven Days That Divide the World* · Rank: evangelical 7, all Christians 9
+* Proponents: John Lennox, *Seven Days That Divide the World*
+  * Rank: evangelical 7, all Christians 9
 
 ---
 
@@ -640,10 +644,12 @@
 
 * **Revelation-Day:** God created over long ages; then over **six literal days He showed** Moses what He had done, one day's account per day
   * Its strength: it answers **how Moses knew** – no human was there, so God must have revealed it
-  * Proponents: P. J. Wiseman, *Creation Revealed in Six Days* (1948) · Rank: evangelical 8, all Christians 10
+  * Proponents: P. J. Wiseman, *Creation Revealed in Six Days* (1948)
+    * Rank: evangelical 8, all Christians 10
 * **Days of divine fiat:** on six literal days God **spoke** the commands; each was **fulfilled later**, over ages
   * Its strength: the days stay **real days**, and **God's word** is at the center
-  * Proponents: Alan Hayward · Rank: evangelical 8, all Christians 10
+  * Proponents: Alan Hayward
+    * Rank: evangelical 8, all Christians 10
 
 ---
 
@@ -670,7 +676,8 @@
   * Yom **can** mean a long period; day 7 is still going on; day 6 seems too full for 24 hours
   * Adam and Eve are **real** – 50,000 to 200,000 years ago
   * Its strength: it takes nature seriously and keeps a **real order** of creative acts and a **real Adam**
-* Proponents: Hugh Ross, Reasons to Believe (RTB) · Rank: evangelical 2, all Christians 5
+* Proponents: Hugh Ross, Reasons to Believe (RTB)
+  * Rank: evangelical 2, all Christians 5
 
 ---
 
@@ -755,7 +762,8 @@
   * Days 1–3 **form** the realms (light, sky and sea, land); days 4–6 **fill** them (lights, birds and fish, animals and man)
   * In time, but **not in sequence**: day 4 recalls day 1 in the same words ("to divide the light from the darkness") – creation kingdoms, then creature kings who **rule** them (Kline)
   * Its strength: a real, **intentional** literary form – noticed since the Middle Ages
-* Proponents: Henri Blocher, Meredith Kline, Lee Irons · Rank: evangelical 3, all Christians 2
+* Proponents: Henri Blocher, Meredith Kline, Lee Irons
+  * Rank: evangelical 3, all Christians 2
 
 ---
 
@@ -793,7 +801,8 @@
   * Genesis 1 is **not about material origins** – it tells how things got their function, not how they were made
   * Walton still affirms creation out of nothing – from the rest of Scripture, not from Genesis 1
   * Its strength: a real **layer of meaning** – the cosmos as God's temple, everything made for a purpose and serving a function
-* Proponents: John Walton, *The Lost World of Genesis One* · Rank: evangelical 4, all Christians 7
+* Proponents: John Walton, *The Lost World of Genesis One*
+  * Rank: evangelical 4, all Christians 7
 
 ---
 
@@ -834,7 +843,8 @@
   * God is uncreated, alone, sovereign over all – no other gods
   * Man, not the sun, is the crown of creation – God's image
   * Weekly Sabbath rest instead of the sun god's daily fight with chaos
-* Proponents: Miller and Soden, *In the Beginning … We Misunderstood* · Rank: evangelical 9, all Christians 4
+* Proponents: Miller and Soden, *In the Beginning … We Misunderstood*
+  * Rank: evangelical 9, all Christians 4
 
 ---
 
@@ -848,7 +858,7 @@
 * Objection: a polemic against false stories **works only if the true story is true**
 * Objection: "myth instead of history" removes the historical Adam too (slide 82)
 * <span class="keep"></span>Keep the addition: **polemic – Genesis answers the ancient Near Eastern myths**
-* Cut the replacement: **myth instead of history**
+* Cut the subtraction: **no history** – myth without the events
 
 ---
 
@@ -862,7 +872,8 @@
 * Adam and his sin are **historical** (Romans 5) – affirmed firmly
   * Adam and Eve about **750,000+ years** ago – *Homo heidelbergensis*
 * The days: **figurative dress** – the sequence of acts real, the 24-hour clock not
-* Proponents: William Lane Craig, *In Quest of the Historical Adam* (2021) · Rank: evangelical 5, all Christians 6
+* Proponents: William Lane Craig, *In Quest of the Historical Adam* (2021)
+  * Rank: evangelical 5, all Christians 6
 
 ---
 
@@ -874,7 +885,7 @@
 * Figurative language is **true without being literal**: "It's raining cats and dogs"
 * Myths are **plastic** (they vary between tellers) and **flexible** (they change over time) – so their societies did not take them literalistically
 * Some features seem "palpably false" if literal: a talking snake, fruit that gives knowledge, a rainless earth watered by a mist – and lifespans near 1,000 years
-* So: real history in the figurative dress of myth – now we test whether the dress removes the referents
+* His conclusion: real history, **clothed in figurative language**
 
 ---
 
