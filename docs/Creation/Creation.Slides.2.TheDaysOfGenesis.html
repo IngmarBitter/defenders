@@ -183,7 +183,7 @@
 <p style="font-family: 'EB Garamond', serif; font-style: italic;">"[...] For the LORD God had not caused it to rain on the earth, and there was no man to till the ground; but **a mist went up from the earth** and watered the whole face of the ground."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Genesis 2:5–6 (NKJV)</em></p>
 
 * "In the day" (be-yom) – a Hebrew idiom for **"when"**: yom used broadly, with no number and no evening-morning
-* Genesis 2 opens its close-up of day 6: no rain yet, no man yet, and the ground watered by a **mist** – the text itself says how (used later against "a rainless earth is fantastic")
+* Genesis 2 opens its close-up of day 6: no rain yet, no man yet, and the ground watered by a **mist** – the text itself says how (used against "a rainless earth is fantastic", slide 75)
 
 ---
 
@@ -432,10 +432,10 @@
 ![](pics/ChurchOrdinaryDays.jpg style="float: right; width: 7rem")
 
 * Hebrew had other words for long ages (for example **olam**) – the author did not use them
-* The church's standard reading was **six ordinary days** – most fathers (Basil: 24h fill one day), Luther, Calvin
+* The church's standard reading was **six ordinary days** – most fathers (Basil: one day = 24 hours), Luther, Calvin
 * The rare deviation went the other way: Origen and Augustine, allegorizing under Greek influence, made creation **instant** – and Augustine still held the earth under 6,000 years
 * No long-age reading of the days arises from the text before the rise of old-earth geology (Hutton, 1795)
-  * A meaning requiring post-1800 knowledge -> Moses, Jesus, and Paul could not have understood creation week
+  * A meaning requiring post-1800 knowledge → Moses, Jesus, and Paul could not have understood creation week
 * Two meanings at once: the **historical account** and the **pattern for our week**
 
 ---
@@ -456,7 +456,7 @@
 ![](pics/FinishedWeekRest.jpg style="float: right; width: 7rem")
 
 * **"The arm of the LORD" is a metaphor** → yes, but a metaphor needs a referent – and the days sit inside the narrative, so the narrative claims them (Where Is the Vehicle?)
-* **Day 7 has no evening – God is still resting, so day 7 is still running; then it is no 24-hour day, and neither need the others be** → God dedicated **one week** to creating, with one day of rest in it; He is not still resting – shabat means **ceased**, as in "shall not cease" (Gen. 8:22); "My Father has been working until now" (John 5:17)
+* **Day 7 has no evening – God is still resting, so day 7 is still running; then it is no 24-hour day, and neither need the others be** → God dedicated **one week** to creating, with one day of rest in it; He is not still resting – shabat means **ceased**, as in "shall not cease" (Genesis 8:22); "My Father has been working until now" (John 5:17)
   * He then walked with Adam and Eve, and has been at work with His people ever since: not creating any more is a continuing **state**, not a continuing **day**
 
 ---
@@ -467,7 +467,7 @@
 
 * **No sun – days 1–3 cannot be ordinary days** → God made light on day 1; the text has day and night before the sun
   * A directional light on an Earth already turning gives ordinary days from day 1 (slide 12)
-* **Trees cannot grow to full size in a day** → "the earth brought forth" (Gen. 1:12): growth, sped up – no creation day ran on natural law; mature from the start, like the wine at Cana, made without the years (Sarfati); command and result both fall in day 3
+* **Trees cannot grow to full size in a day** → "the earth brought forth" (Genesis 1:12): growth, sped up – no creation day ran on natural law; mature from the start, like the wine at Cana, made without the years (Sarfati); command and result both fall in day 3
 * **Water cannot drain off land in a day – the Flood took 150 days (Genesis 8:3)** → that was runoff; day 3 was a command: "and it was so"
 
 ---
@@ -539,7 +539,7 @@
 ![](pics/MosesLimitedScience.jpg style="float: right; width: 7rem")
 
 * God created in six 24-hour days, and Moses **described it with the limited science of his time**
-  * For example, the firmament (Gen. 1:6f; raqia) as a solid dome
+  * For example, the firmament (Genesis 1:6f; raqia) as a solid dome
   * The account "is completely bound to the cosmological knowledge of its time" and means to convey it – a theology that used the science it had (von Rad)
   * It hears the text honestly: the author **meant ordinary days**
     * No professor of Hebrew "at any world-class university" doubts the writer meant six days "of 24 hours" – a hostile witness: James Barr, Oxford professor of Hebrew and no believer in Genesis (letter, 1984)
@@ -555,7 +555,7 @@
 * Objection: no human was there – Genesis 1 is **God's account, revealed**, and God's science is not limited
   * Reply: God accommodated, speaking through Moses' picture of the world
     * Rebuttal: everyday terms ("sunrise") are not error – but God cannot assert a false cosmos
-* Objection: raqia need not be a solid dome – birds fly "across the face of the firmament" (Gen. 1:20): it is **the sky covering the whole earth**
+* Objection: raqia need not be a solid dome – birds fly "across the face of the firmament" (Genesis 1:20): it is **the sky covering the whole earth**
   * Reply: raqa means to beat out metal – a solid dome holding back the waters above
     * Rebuttal: context determines which meaning applies – same verb, similar context: "spread forth the earth" (Isa. 42:5), and no translator puts hammered metal there
 * <span class="keep"></span>Keep the addition: **the author meant ordinary days**
@@ -593,7 +593,7 @@
 ![](pics/UnformedNotRuined.jpg style="float: right; width: 7rem")
 
 * Objection: verse 2 is a circumstantial clause – "Now the earth **was**", not "**became**" (AiG; Craig agrees)
-  * Reply: hayah can mean "became" – Lot's wife "became a pillar of salt" (Gen. 19:26)
+  * Reply: hayah can mean "became" – Lot's wife "became a pillar of salt" (Genesis 19:26)
     * Rebuttal: "became" there is the narrative verb form; verse 2 puts the noun first – a description, not an event
 * Objection: Isaiah 45:18 is about God's goal – "He formed it to be inhabited" – not about a ruin
 * Objection: a prior life world is "utterly foreign to the text" – "concordism at its very worst" (Craig)
@@ -604,7 +604,7 @@
 
 ![](pics/EarthAlreadyThereDawn.jpg style="float: right; width: 7rem")
 
-* Variant: "**When** God began to create the heavens and the earth" (Gen. 1:1 as a dependent clause, NRSV)
+* Variant: "**When** God began to create the heavens and the earth" (Genesis 1:1 as a dependent clause, NRSV)
   * Any time before day 1 – no ruin, no fall of Satan, six literal days
 * Objection: the Masoretic accents and all ancient versions, Septuagint included, read 1:1 as a **complete sentence**
 * Objection to both: Exodus 20:11 – "in six days the LORD made the heavens and the earth": they are **inside** the six days
@@ -714,7 +714,7 @@
 
 * Objection: the official timeline does not fit the days:
   * **Day 1:** sun, stars, and first life read into "the heavens and the earth"; rachaph (hovering) is not creating life
-  * **Day 2:** hundreds of millions of years of cloud, yet "no rain" (Gen. 2:5)?
+  * **Day 2:** hundreds of millions of years of cloud, yet "no rain" (Genesis 2:5)?
   * **Day 3:** plants an age before the sun (day 4) and their pollinators (days 5–6)?
   * **Day 4:** "God made two great lights" (verse 16)
     * Reply: day 4 only made them **visible** – hidden by cloud since day 1 (Ross)
@@ -731,13 +731,12 @@
 
 * Objection: millions of years of **predation, disease, and extinction** – then called "very good" (Genesis 1:31)?
   * Reply: predation is **God's provision** – "The young lions … seek their food from God" (Psalm 104:21)
-    * Rebuttal: N/A to creation week – Psalm 104 is the psalmist's **worship** of God's care for today's world: Lebanon, ships, sinners (verses 16, 26, 35)
+    * Rebuttal: not about creation week – Psalm 104 is the psalmist's **worship** of God's care for today's world: Lebanon, ships, sinners (verses 16, 26, 35)
   * Reply: only **human** death came with the fall (Rom. 5:12)
-    * Rebuttal: the beasts too were given plants to eat (Gen. 1:29f) -> fossil predators only **after** the fall
-* Objection: **thorns** because of the fall (Gen. 3:18)
-  * -> fossil thorns can't be long before man
+    * Rebuttal: the beasts too were given plants to eat (Gen. 1:29f) → fossil predators only **after** the fall
+* Objection: **thorns** because of the fall (Genesis 3:18) → fossil thorns can't be long before man
 * Objection: death is an **enemy** (1 Corinthians 15:26) – not a tool of creation
-* Objection: the curse on "every beast" (Gen. 3:14): on day-age, what changed?
+* Objection: the curse on "every beast" (Genesis 3:14): on day-age, what changed?
 
 ---
 
@@ -933,7 +932,7 @@
 
 * **A rainless Earth "fantastic" (Craig)?** Genesis 2's opening snapshot: "a mist went up" (2:6) – not a forever climate
   * After the Fall the ground is cursed (Genesis 3:17–19); rain can now be too much or too little
-  * Hebrew *'ed* can be a spring or rising groundwater – water without end
+  * Hebrew *'ed* can be a spring or rising groundwater – water from below, not from rain
 * **Genesis 1 and 2 inconsistent?** Genesis 2 **zooms in on day 6** – a close-up, not a second order
 * **Plants (2:5):** "cultivated plants" is too clever by half (Craig) – but 2:5 states conditions (no rain, no tiller), not causes
 * **Animals (2:19):** "formed" can be pluperfect (NIV "had formed"); only beasts of the field and birds are brought to be named
@@ -958,7 +957,7 @@
 
 * The fruit work by a **created** property, not a miracle, like bread nourishing or hemlock killing; God's command opposed the eating, not the tree's working
 * The knowledge of good and evil came from the **act** of disobedience, not from chemistry – a chain told across Genesis 3: disobedience, eyes opened, fear of God, shame (3:7–10)
-* God guards the tree of life because it is real and works (Genesis 3:22–24) – and it returns "for the healing of the nations" (Revelation 22:2)
+* God guards the tree of life because it is real and works (Genesis 3:22–24)
 * A real tree of life is **no harder** for the Creator than a real Adam
 
 ---
@@ -1026,7 +1025,7 @@
 * **Polemic:** God alone, against the myths (Miller and Soden)
 * **Figure:** trees, rib, days carry meaning – each with its referent (Mytho-History)
 * **Moral:** the Sabbath pattern
-* **Also kept:** the author meant days (Literal Naive), a first state (Gap), real days of divine action (Day-Gap), sequence (Day-Age), revelation (Revelation-Day)
+* **Also kept:** the author meant days (Literal Naive), a first state (Gap), real days of divine action (Day-Gap), revelation (Revelation-Day), sequence (Day-Age)
 * The whole outshines its facets – **one artful text**; facets add **meaning**, they never change the **age**
 
 ---
