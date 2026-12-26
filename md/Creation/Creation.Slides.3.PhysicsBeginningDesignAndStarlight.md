@@ -18,7 +18,7 @@
 
 ![](pics/HandsEarth.jpg style="float: right; width: 10rem")
 
-* Deck 2: Genesis 1 teaches six historical days, a few thousand years ago
+* [The Days of Genesis](Creation.Slides.2.TheDaysOfGenesis.html): six historical days, a few thousand years ago – the core of the diamond
 * Now the science decks: what do **physics and astronomy** say?
 * Three questions:
   * Did the universe have a **beginning**, and is it **designed**?
@@ -28,13 +28,13 @@
 
 ---
 
-## Why This Deck: Has Science Disproven the Bible?
+## Has Science Disproven the Bible?
 
 ![](pics/BibleAndScienceBooks.jpg style="float: right; width: 8rem")
 
 <p style="font-family: 'EB Garamond', serif; font-style: italic;">"The works of the LORD are great, **Studied by all who have pleasure in them**."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Psalm 111:2 (NKJV)</em></p>
 
-* Schools and universities teach it as settled: **science has disproven the Bible** – the earth is old, life evolved, Genesis is myth
+* Schools and universities teach it as settled: **science has disproven the Bible** – the Big Bang made the universe billions of years ago, life evolved, man from apelike ancestors, Genesis is myth
 * Science done well – observations first, assumptions named – **supports creation**, and with it the Bible
 * This deck: the heavens **declare a beginning and a Designer** – and starlight is a question to study, not a proof against the text
 
@@ -44,13 +44,16 @@
 
 ---
 
-## The Universe Had a Beginning
+## A Beginning Needs a Beginner
 
 ![](pics/BigBangModel.png style="float: right; width: 11rem")
 
-* The Kalam argument: whatever begins to exist has a cause; the universe began to exist; so the universe has a cause
+* The Kalam argument:
+  1. Whatever begins to exist has a cause
+  2. The universe began to exist
+  3. → The universe has a cause
 * The physical evidence:
-  * Expansion traced back ends at a **boundary** – the beginning of space-time
+  * Expansion traced back points to a **boundary** – the beginning of space-time
   * Thermodynamics: the universe is running down – so no infinite past
   * Borde–Guth–Vilenkin: any expanding universe has a **finite past**
 * The cause: uncaused, timeless, spaceless, immaterial, enormously powerful, personal
@@ -58,19 +61,22 @@
 
 ---
 
-## Fine-Tuned for Life
+## Design Needs a Designer
 
 ![](pics/FineTuningOfTheUniverse.jpg style="float: right; width: 7rem")
 
-* Gravity, the strong and weak nuclear forces, and electromagnetism sit in a razor-thin life-permitting range
-* Strong force 0.3% stronger: only heavy elements; 2% weaker: only hydrogen
-* Cosmological constant: fine-tuned to about 1 part in 10<sup>120</sup>
-* Not by **chance** (too improbable), not by **law** (no law fixes the values) – **design** is the best explanation
+* Many numbers in physics sit in a razor-thin life-permitting range:
+  * Strong force: 0.3% stronger – only heavy elements; 2% weaker – only hydrogen
+  * Cosmological constant: 1 part in 10<sup>120</sup>
+  * Initial entropy: 1 in 10<sup>10<sup>123</sup></sup> (Penrose)
+  * 100+ more (Hugh Ross)
+* Not by <del>**chance**</del> (too improbable), not by <del>**law**</del> (no natural law fixes the values)
+  * → **design** is the best explanation → requires a **Designer**
 * Full case: [Fine-Tuning of the Universe](../FineTuning/FineTuning.slides.html)
 
 ---
 
-## Design Needs a Designer
+## Common Ground: One Creator
 
 ![](pics/GodFingerprint.jpg style="float: right; width: 7rem")
 
@@ -78,7 +84,7 @@
 
 * Beginning and fine-tuning point to a transcendent, intelligent, free Creator
 * Young-earth and old-earth Christians **agree** on all of this
-* Where they part ways is the **timeline** – next
+  * Where they part ways is the **timeline** – next
 
 ---
 
@@ -91,6 +97,7 @@
 ![](pics/Cosmos.jpg style="float: right; width: 10rem")
 
 * The universe began about 13.8 billion years ago from an extremely hot, dense state
+  * Age estimates: 2 (Hubble 1929), 10–20 (Sandage 1970s), 13.8 (Planck 2013), 12.6 (Riess 2019), 26.7 (Gupta 2023)
 * Space itself expanded; energy cooled into hydrogen and helium
 * Gas clouds collapsed into stars and galaxies; stars forged heavier elements and exploded
 * Earth and planets formed later from that debris
@@ -106,36 +113,25 @@
 * The evidence forced a **beginning** – exactly what Genesis 1:1 said all along
 * Physicist Paul Davies: the Big Bang "represents a **true miracle**"
 * So the Kalam argument rightly uses this evidence: the universe began to exist
-* Keep this: a beginning out of nothing is biblical (Deck 1)
+* <span class="keep"></span>Keep this: a beginning out of nothing is biblical ([Creation out of Nothing](Creation.Slides.1.CreationOutOfNothing.html))
 
 ---
 
-## The Opposing View: Big Bang Creation
+## Big Bang Creation
 
 ![](pics/GodUnlimitedPower.jpg style="float: right; width: 8rem")
 
 * **Hugh Ross** (Reasons to Believe), astronomer, fairly stated:
   * The Big Bang was a major factor in his coming to Christ: a beginning implies a **Beginner**
-  * Bible authors described its features long before scientists did
+  * "He stretches out the heavens" (Isaiah 40:22; Job 9:8): the Bible described cosmic **expansion** long before scientists did
   * Space, time, matter, and energy begin together – creation out of nothing (Hebrews 11:3)
   * The fine-tuned expansion rate is evidence of **design**
-  * The days are long ages; the Bible and nature tell the **same story** (Deck 2)
+  * The days are long ages; on day 4 the stars become **visible** – see Day-Age in [The Days of Genesis](Creation.Slides.2.TheDaysOfGenesis.html)
+  * → God caused the Big Bang as His means to create the universe → **no contradiction** with science
 
 ---
 
-## Ross: "He Stretches Out the Heavens"
-
-![](pics/GodWordEarth.jpg style="float: right; width: 8rem")
-
-<p style="font-family: 'EB Garamond', serif; font-style: italic;">"It is He who sits above the circle of the earth, And its inhabitants are like grasshoppers, **Who stretches out the heavens like a curtain**, And spreads them out like a tent to dwell in."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Isaiah 40:22 (NKJV)</em></p>
-
-* Ross reads this (and Job 9:8, Isaiah 42:5; 44:24) as **cosmic expansion**
-* Day 4: a hazy atmosphere clears, so sun, moon, and stars become **visible**
-* Answer: a poetic picture of God's power – not a cosmology lesson (concordism)
-
----
-
-## Where We Part Ways (1): The Order
+## Big Bang vs. Genesis: The Order
 
 ![](pics/RosetteNebula.jpg style="float: right; width: 7rem")
 
@@ -147,7 +143,7 @@
 
 ---
 
-## Where We Part Ways (2): Time and Destiny
+## Big Bang vs. Genesis: Time and Destiny
 
 ![](pics/GodCosmosClock.jpg style="float: right; width: 10rem")
 
@@ -158,26 +154,42 @@
 
 ---
 
-## Where We Part Ways (3): Natural Process Alone?
+## Big Bang vs. Genesis: Natural Process Alone?
 
 ![](pics/ArrogantScientist.jpg style="float: right; width: 7rem")
 
+<p style="font-family: 'EB Garamond', serif; font-style: italic;">"**By the word of the LORD the heavens were made**, And all the host of them by the breath of His mouth."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Psalm 33:6 (NKJV)</em></p>
+
 * Ross: "The entire process of stellar evolution is by **natural process alone**. We do not have to invoke Divine intervention at any stage"
-* Scripture: the heavens were made **by His word** (Psalm 33:6)
 * Jason Lisle (AiG): the Big Bang was an attempt to explain origins **without God** – so it cannot simply be "added" to the Bible
 * For Ross the stars form by natural process alone; Genesis 1:16 and Psalm 33:6 say God made them
 
 ---
 
-## Scientific Problems (Lisle)
+## Extrapolation, Not Observation
 
-![](pics/ScaleWithQuestions.jpg style="float: right; width: 7rem")
+![](pics/BigBangModelCut.png style="float: right; width: 11rem")
+
+* We observe the universe **today**: its expansion – the opening angle of the cone
+* Running it back to a point is **extrapolation** – theory, not observation
+* Nothing measures how far back the cone goes, or whether its shape held
+* A valid alternative: extrapolate back only to **creation week** – before that, God's **miraculous** making ("He made the stars also", Genesis 1:16)
+* Both are theories about the unobserved past – the eyewitness account tells us which one happened
+* The beginning stands (slide 5) – what is extrapolated is the **age**
+
+---
+
+## Big Bang vs. Observations
+
+![](pics/ScaleWithQuestions.jpg style="float: right; width: 4rem")
 
 * **Missing monopoles** – a hot Big Bang should have made many; none found
-* **Flatness** – expansion balanced against gravity to an extreme precision
-* **Antimatter** – energy makes equal matter and antimatter; we see almost only matter
-* **Inflation** fixes several problems – but what started and stopped it?
-* 2004 open letter by secular scientists: the model leans on unobserved **inflation, dark matter, and dark energy**
+* **Flatness** – expansion balanced against gravity with a precision the model cannot explain
+* **Antimatter** – Big Bang energy turning into matter predicts **equal amounts** of matter and antimatter; yet antimatter appears only fleetingly, never as stars or galaxies
+* **Inflation** (space expanding far **faster than light** at the start)
+  * What started and stopped it? How can it be that fast?
+* **Dark matter** – supposedly 85% of all matter, passing through every room on Earth – never detected
+* More: **star formation** ([Stars and Heavy Elements](#slide30))
 
 ---
 
@@ -187,9 +199,11 @@
 
 * Grant the good: a beginning, fine-tuning, a Beginner – we use them too
 * But reading the Big Bang **into** Genesis is concordism – the text's order and six days must bend
-* Models come and go: if the Big Bang is revised, does the Bible's "meaning" change with it?
+* "Stretches out the heavens": a picture of God's power, not a cosmology lesson
 * Better: take the **beginning** from the evidence, take the **timeline** from the text
 * God's Word does not need updating: He "got it exactly right the first time" (Lisle)
+* <span class="keep"></span>Keep the addition: **a beginning, fine-tuning, a Beginner**
+* Cut the subtraction: **the timeline from the model, not the text**
 
 ---
 
@@ -254,8 +268,9 @@
 
 * Einstein: gravity slows time (measured with atomic clocks)
 * Russell Humphreys, *Starlight and Time* (1994): a **white hole** cosmology – earth deep in a gravity well, so billions of years pass out there while days pass here
+* Hartnett, with Carmeli's relativity: galaxy rotation fits with **no dark matter** – left free, it came out zero
 * Requires a finite universe with us near its **center**
-* **Open problems**: many math details remain; Humphreys himself moved on to a second and a third model; John Hartnett also abandoned his variant
+* **Open problems**: many math details remain; Humphreys himself moved on to a second and a third model; Hartnett gave up his model for ASC (next)
 
 ---
 
@@ -321,12 +336,14 @@
 
 ## The Big Bang Has a Starlight Problem Too
 
-![](pics/ScaleImbalance.jpg style="float: right; width: 7rem")
+![](pics/WmapTimelineInflation.png style="float: right; width: 11rem")
 
 * The cosmic microwave background is the same temperature in all directions (1 part in 100,000)
-* Same temperature needs **exchange of light** – but opposite regions were never in contact within 13.8 billion years
-* This is the **horizon problem** – a light-travel-time problem
-* The fix is inflation – no direct evidence, no known mechanism
+* Same temperature needs **exchange of light** – but opposite regions were never in contact: the **horizon problem**, a light-travel-time problem
+* The fix is inflation (faster-than-light expansion) – no direct evidence, no known mechanism
+  * Like YEC, it needs more than light crossing a fixed space at **c**
+    * The very assumption used against YEC
+  * → Whatever solves their horizon problem, we may use for creation week
 * So distant starlight cannot decide between the Bible and the Big Bang
 
 ---
@@ -351,9 +368,11 @@
 ![](pics/GodSpheres.jpg style="float: right; width: 8rem")
 
 * Gas clouds are light-years across – far larger than a stable star; gas pressure makes them **expand**, not collapse
+  * Compression heats the gas – the rising pressure stops the collapse before a star can form
 * The complete birth of a star has **never been observed** (Don DeYoung, Faulkner)
 * "The truth is that we don't understand star formation at a fundamental level" – Abraham Loeb, Harvard
-* "Star nurseries": the Horsehead Nebula was measured **expanding**
+* "If none of us knew in advance that stars exist, frontline research would offer plenty of convincing reasons for why stars could never form" – Neil deGrasse Tyson
+  * → No observed, worked-out process forms a star from gas – only unconfirmed proposals
 
 ---
 
@@ -364,7 +383,7 @@
 * If heavy elements came from earlier stars, the first stars had **none** ("Population III")
 * Some should still shine today – their lifespan exceeds the Big Bang age
 * Over 100 billion stars in our galaxy – **not one** is free of heavy elements
-* Supernova remnants we see appear young (Crab Nebula: seen 1054)
+* Supernova remnants: in an old galaxy thousands should have reached the late, widely spread stage – we see few (Riddle)
 * Consistent with stars **made with** heavy elements from the start
 
 ---
@@ -404,6 +423,7 @@
 <p style="font-family: 'EB Garamond', serif; font-style: italic;">"He counts the number of the stars; He calls them all by name."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Psalm 147:4 (NKJV)</em></p>
 
 * Be honest: starlight is an open research question – and the Big Bang has its own
+  * The age is extrapolated, not observed – and whatever solves their horizon problem, we may use for creation week
 * The size of the universe shows the size of its **Maker**
 
 ---
@@ -417,7 +437,7 @@
 * **Danny Faulkner** (Answers in Genesis), survey of distant starlight solutions; the dasha solution
 * **Hugh Ross** (Reasons to Believe), *Overcoming Objections to the Big Bang Creation Model*, opposing view
 * **Mike Riddle** (Train2Equip), *Astronomy and the Bible*, on star formation
-* **Jonathan Sarfati** (CMI), *The Universe Is Finely Tuned for Life*
+* **Jonathan Sarfati** (CMI), *The Universe Is Finely Tuned for Life*; **Paul Davies**, *The Edge of Infinity*; **Roger Penrose**, initial entropy; **NASA / WMAP Science Team**, timeline image; **Neil deGrasse Tyson**, *Death by Black Hole*
 
 ---
 
@@ -430,6 +450,7 @@
 
 ---
 
+<style>li:has(> .keep) { margin-top: 0.6em; }</style>
 <!-- Markdeep slides stuff -->
 <script>
     markdeepSlidesOptions = {

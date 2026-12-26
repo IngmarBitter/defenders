@@ -28,13 +28,13 @@
 
 ---
 
-## Why This Deck: Has Science Disproven the Bible?
+## Has Science Disproven the Bible?
 
 ![](pics/BibleAndScienceBooks.jpg style="float: right; width: 8rem")
 
 <p style="font-family: 'EB Garamond', serif; font-style: italic;">"The works of the LORD are great, **Studied by all who have pleasure in them**."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Psalm 111:2 (NKJV)</em></p>
 
-* Schools and universities teach it as settled: **science has disproven the Bible** – the earth is old, life evolved, Genesis is myth
+* Schools and universities teach it as settled: **science has disproven the Bible** – the Big Bang made the universe billions of years ago, life evolved, man from apelike ancestors, Genesis is myth
 * Science done well – observations first, assumptions named – **supports creation**, and with it the Bible
 * This deck: the chemistry of life says life **does not make itself** – it needs a Life-Giver
 

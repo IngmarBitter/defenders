@@ -13,6 +13,15 @@ Working doc (plain markdown, md-only, never mirrored to `docs/`). Plans the deck
   - (a) What the text says and which readings make hermeneutical sense – Craig (Series 4 Excursus 1–21) is the main source.
   - (b) How the text relates to science – CMI / AiG / ICR / DI are the main sources (`Sources/`), Craig Excursus 22–30 as the counterpart, RTB and BioLogos as opposing views to steelman.
 - **Deck modes** (root.ai.md): the Genesis deck is mode (a) integration throughout, in a facet-cutting layout – the Diamond is stated first, then each view is examined for the facet it adds and polished (its flaws cut away). The science decks are evidence decks: state the claim, give the evidence, answer the rival.
+- **Science deck pattern** (Deck 3 is the template):
+  - Opening: Outline; Where We Are; Has Science Disproven the Bible? (the secular claims: the Big Bang made the universe billions of years ago, life evolved, man from apelike ancestors, Genesis is myth).
+  - Recap of what Christians share, with arguments laid out as numbered steps and a "→" conclusion sub-bullet.
+  - The rival science view stated fairly on **one** slide, its own conclusion as its last point; no objections on that slide. Points already covered in The Days of Genesis are linked, not repeated.
+  - Then "<Model> vs. Genesis: <topic>" slides (the text disagrees), an "Extrapolation, Not Observation" slide where the model reaches into the unobserved past, and "<Model> vs. Observations" (the data disagrees).
+  - The answer slide ends with "Keep the addition: …" / "Cut the subtraction: …", with the `keep` gap above the Keep line (as in Deck 2).
+  - Competing creationist answers each with a strength and its **open problems**, then a summary slide.
+  - Close: Practical Takeaways, Credits, Navigation.
+  - Slide verses as block quotes rather than inline references where a verse carries the slide; strike through rejected options (`<del>`); terms like inflation defined at first use.
 
 ## Overlap with Existing Decks
 
@@ -117,11 +126,13 @@ One big deck in the **facet-cutting pattern**: the Diamond comes first, as the t
 
 ### Deck 3 – Physics: Beginning, Design, and Starlight
 
-- Recap slides: the universe had a beginning (Kalam link), fine-tuning (FineTuning link) – design needs a Designer.
-- The Big Bang: what it gets right (a beginning) and where YEC parts ways (Lisle; RTB as the opposing view).
-- Distant starlight: mature creation, c-decay, relativistic models, the anisotropic synchrony convention (Faulkner survey).
-- Stars and heavy elements.
-- Takeaways.
+- Recap: A Beginning Needs a Beginner (Kalam as three numbered steps, Borde–Guth–Vilenkin, thermodynamics; Kalam link); Design Needs a Designer (strong force, cosmological constant, Penrose's initial entropy, 100+ more; chance and natural law struck through → design → a Designer; FineTuning link); Common Ground: One Creator.
+- The Big Bang: what the model says (age estimates 2 to 26.7 billion years, Hubble to Gupta); what it gets right (a beginning; Davies); Big Bang Creation (Hugh Ross, one slide).
+- Big Bang vs. Genesis: the order (Psalm 33:6 and Genesis 1:16), time and destiny, natural process alone; Extrapolation, Not Observation (the cone cut off at creation week); Big Bang vs. Observations (Lisle: monopoles, flatness, antimatter, inflation, the 2004 open letter); Answering Big Bang Creation (Keep: a beginning, fine-tuning, a Beginner / Cut: the timeline from the model).
+- Distant starlight: the problem, hidden assumptions, five answers – mature creation, c-decay, relativistic models (Humphreys; Hartnett with Carmeli, no dark matter, later ASC), the anisotropic synchrony convention (Lisle), Faulkner's dasha – each with open problems; summary; the Big Bang's own horizon problem.
+- Stars and heavy elements: the secular story, can gas clouds make stars, missing first-generation stars, supernova remnants (Riddle); He Calls Them All by Name.
+- Takeaways: use the common ground; starlight with humility and wonder.
+- Further material: CSC 2017 "The Distant Starlight Dilemma" (Keynote in `C:/_/me/bible/Apologetics/Creation Super Conference/2017/keynote/`): inflation, horizon and baryon problems, star formation quotes (Tyson, Ward-Thompson), Carmeli galaxy rotation.
 
 ### Deck 4 – Geology: The Flood, Fossils, and the Age of the Earth
 
