@@ -14,7 +14,7 @@ Working doc (plain markdown, md-only, never mirrored to `docs/`). Plans the deck
   - (b) How the text relates to science – CMI / AiG / ICR / DI are the main sources (`Sources/`), Craig Excursus 22–30 as the counterpart, RTB and BioLogos as opposing views to steelman.
 - **Deck modes** (root.ai.md): the Genesis deck is mode (a) integration throughout, in a facet-cutting layout – the Diamond is stated first, then each view is examined for the facet it adds and polished (its flaws cut away). The science decks are evidence decks: state the claim, give the evidence, answer the rival.
 - **Science deck pattern** (Deck 3 is the template):
-  - Opening: Outline; Where We Are; Has Science Disproven the Bible? (the secular claims: the Big Bang made the universe billions of years ago, life evolved, man from apelike ancestors, Genesis is myth).
+  - Opening: Outline; Where We Are; Has Science Disproven the Bible? (the secular claims: the Big Bang made the universe billions of years ago, life evolved, man from apelike ancestors, Genesis is legend).
   - Recap of what Christians share, with arguments laid out as numbered steps and a "→" conclusion sub-bullet.
   - The rival science view stated fairly on **one** slide, its own conclusion as its last point; no objections on that slide. Points already covered in The Days of Genesis are linked, not repeated.
   - Then "<Model> vs. Genesis: <topic>" slides (the text disagrees), an "Extrapolation, Not Observation" slide where the model reaches into the unobserved past, and "<Model> vs. Observations" (the data disagrees).
