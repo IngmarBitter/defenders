@@ -21,16 +21,18 @@ All ten items below were applied on 2026-10-10 (new slides: "Mytho-History: Crai
 
 ## Deck 3 – Physics
 
-11. **The deck uses Big Bang evidence for the Kalam, then says "the universe never was that hot."** Fix: retitle "Scientific Problems (Lisle)" to "Problems for the Naturalistic Story" and open with "What we keep: the expansion and the beginning are observed. What we question: the billions of years and stars before earth." Then monopoles and antimatter argue against the hot naturalistic early universe, not against a beginning.
-12. **Flatness listed as a Big Bang problem, but it is the fine-tuning argument.** Fix: drop it from that slide, or say "flatness embarrasses the atheist, not Ross; it is fine-tuning."
-13. **Redshift and CMB are named as evidence and never answered.** Fix: one bullet on "Answering Big Bang Creation": the redshift and CMB are real; young-creation cosmologies try to explain them and are unfinished; we hold the timeline on the text, not on finished physics.
-14. **The ASC critique is unsourced and inverts Lisle's point.** "A convention describes, it does not explain" treats Lisle's own claim as a flaw. Fix: replace both bullets and the summary line with Faulkner's nuance: Lisle does not claim the light physically arrives instantly; Genesis speaks from the earth's surface where the stars' light appeared on Day 4; the open question is whether the Bible really uses cosmic local time.
-15. **Dasha "a miracle cannot be tested" is not Faulkner's.** Fix: use Faulkner's "Probably not" and "We don't know", add the real open question of light from events after Day 4 such as SN 1987A, and Lisle's flashlight analogy as the answer to "untestable".
-16. **Crab Nebula bullet is a non-argument on the wrong slide.** Fix: cut it, or restate Riddle's actual point on a young-universe slide: all observed supernova remnants look under 10,000 years old.
-17. **No positive young-universe astronomy at all.** Fix: one new slide "Clocks That Look Young" from Lisle's conclusion and Riddle: spiral arms winding up, hot blue stars, comets and the unobserved Oort cloud, moon recession, with Lisle's caveat that these too involve assumptions.
-18. **Observational versus historical science distinction is missing.** Fix: state it on "The Problem": distances are repeatable observation, ages are historical inference. Add Lisle's flashlight on the hidden-assumptions slide.
-19. **Dated "never observed" star-formation quotes** from 1976 to 2002 will draw pushback. Fix: use DeYoung's actual words, "the complete birth has never been watched", and "no confirmed Population III star" instead of "not one".
-20. **Sarfati is credited but unused.** Fix: drop him, or use his firing-squad answer to "we should not be surprised" on the fine-tuning slide.
+Items 11–20 are applied in the deck (some with adjusted wording). Kept here for reference until Ingmar has reviewed them.
+
+11. DONE – **The deck uses Big Bang evidence for the Kalam, then says "the universe never was that hot."** Fix: retitle "Scientific Problems (Lisle)" to "Problems for the Naturalistic Story" and open with "What we keep: the expansion and the beginning are observed. What we question: the billions of years and stars before earth." Then monopoles and antimatter argue against the hot naturalistic early universe, not against a beginning.
+12. DONE – **Flatness listed as a Big Bang problem, but it is the fine-tuning argument.** Fix: drop it from that slide, or say "flatness embarrasses the atheist, not Ross; it is fine-tuning."
+13. DONE – **Redshift and CMB are named as evidence and never answered.** Fix: one bullet on "Answering Big Bang Creation": the redshift and CMB are real; young-creation cosmologies try to explain them and are unfinished; we hold the timeline on the text, not on finished physics.
+14. DONE – **The ASC critique is unsourced and inverts Lisle's point.** "A convention describes, it does not explain" treats Lisle's own claim as a flaw. Fix: replace both bullets and the summary line with Faulkner's nuance: Lisle does not claim the light physically arrives instantly; Genesis speaks from the earth's surface where the stars' light appeared on Day 4; the open question is whether the Bible really uses cosmic local time.
+15. DONE – **Dasha "a miracle cannot be tested" is not Faulkner's.** Fix: use Faulkner's "Probably not" and "We don't know", add the real open question of light from events after Day 4 such as SN 1987A, and Lisle's flashlight analogy as the answer to "untestable".
+16. DONE – **Crab Nebula bullet is a non-argument on the wrong slide.** Fix: cut it, or restate Riddle's actual point on a young-universe slide: all observed supernova remnants look under 10,000 years old.
+17. DONE – **No positive young-universe astronomy at all.** Fix: one new slide "Clocks That Look Young" from Lisle's conclusion and Riddle: spiral arms winding up, hot blue stars, comets and the unobserved Oort cloud, moon recession, with Lisle's caveat that these too involve assumptions.
+18. DONE – **Observational versus historical science distinction is missing.** Fix: state it on "The Problem": distances are repeatable observation, ages are historical inference. Add Lisle's flashlight on the hidden-assumptions slide.
+19. DONE – **Dated "never observed" star-formation quotes** from 1976 to 2002 will draw pushback. Fix: use DeYoung's actual words, "the complete birth has never been watched", and "no confirmed Population III star" instead of "not one".
+20. DONE – **Sarfati is credited but unused.** Fix: drop him, or use his firing-squad answer to "we should not be surprised" on the fine-tuning slide.
 
 ## Deck 4 – Geology
 

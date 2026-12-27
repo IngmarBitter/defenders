@@ -126,12 +126,13 @@ One big deck in the **facet-cutting pattern**: the Diamond comes first, as the t
 
 ### Deck 3 – Physics: Beginning, Design, and Starlight
 
+- Two sessions: slides 0–17 (recap and the Big Bang), then slides 18–41 (starlight, stars, takeaways).
 - Recap: A Beginning Needs a Beginner (Kalam as three numbered steps, Borde–Guth–Vilenkin, thermodynamics; Kalam link); Design Needs a Designer (strong force, cosmological constant, Penrose's initial entropy, 100+ more; chance and natural law struck through → design → a Designer; FineTuning link); Common Ground: One Creator.
 - The Big Bang: what the model says (age estimates 2 to 26.7 billion years, Hubble to Gupta); what it gets right (a beginning; Davies); Big Bang Creation (Hugh Ross, one slide).
-- Big Bang vs. Genesis: the order (Psalm 33:6 and Genesis 1:16), time and destiny, natural process alone; Extrapolation, Not Observation (the cone cut off at creation week); Big Bang vs. Observations (Lisle: monopoles, flatness, antimatter, inflation, the 2004 open letter); Answering Big Bang Creation (Keep: a beginning, fine-tuning, a Beginner / Cut: the timeline from the model).
-- Distant starlight: the problem, hidden assumptions, five answers – mature creation, c-decay, relativistic models (Humphreys; Hartnett with Carmeli, no dark matter, later ASC), the anisotropic synchrony convention (Lisle), Faulkner's dasha – each with open problems; summary; the Big Bang's own horizon problem.
-- Stars and heavy elements: the secular story, can gas clouds make stars, missing first-generation stars, supernova remnants (Riddle); He Calls Them All by Name.
-- Takeaways: use the common ground; starlight with humility and wonder.
+- Big Bang vs. Genesis: the order (Psalm 33:6 and Genesis 1:16), time and destiny, natural process alone; Extrapolation, Not Observation (the cone cut off at creation week); Big Bang vs. Observations (opens with what we keep and what we question; monopoles, antimatter, inflation, dark matter); Answering Big Bang Creation (Keep: a beginning, fine-tuning, a Beginner / Cut: the timeline from the model).
+- Distant starlight: the problem, hidden assumptions, five answers – mature creation, c-decay, relativistic models (Humphreys; Hartnett with Carmeli, later ASC), the anisotropic synchrony convention (Lisle), Faulkner's dasha – each with open problems; summary; the Big Bang's own horizon problem.
+- Stars and heavy elements: the secular story, can gas clouds make stars, missing first-generation stars; Clocks That Look Young (spiral arms, hot blue stars, comets, each with the rival answer); He Calls Them All by Name.
+- Takeaways: what the evidence supports (strongly supported, consistent, open, known from the text); use the common ground; starlight with humility and wonder.
 - Further material: CSC 2017 "The Distant Starlight Dilemma" (Keynote in `C:/_/me/bible/Apologetics/Creation Super Conference/2017/keynote/`): inflation, horizon and baryon problems, star formation quotes (Tyson, Ward-Thompson), Carmeli galaxy rotation.
 
 ### Deck 4 – Geology: The Flood, Fossils, and the Age of the Earth
