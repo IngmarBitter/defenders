@@ -41,7 +41,7 @@ You are building ONE Markdeep slide deck for Ingmar Bitter's church apologetics 
 4. Every image path exists in `R/docs/Creation/pics/`.
 
 ## Motivation slide (science decks 3–7)
-Right after "Where We Are": "Why This Deck: Has Science Disproven the Bible?" – Psalm 111:2, then: schools and universities teach science has disproven the Bible; science done well supports creation and with it the Bible; then the deck's own claim in one line.
+Right after "Where We Are": "Why This Deck: Has Science Disproven the Bible?" – Psalm 111:2, then: many students come away believing science has disproven the Bible; science done well supports creation and with it the Bible; then the deck's own claim in one line.
 
 ## Navigation slide (last content slide)
 ```

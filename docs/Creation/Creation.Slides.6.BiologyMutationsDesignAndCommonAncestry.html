@@ -34,7 +34,7 @@
 
 <p style="font-family: 'EB Garamond', serif; font-style: italic;">"The works of the LORD are great, **Studied by all who have pleasure in them**."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Psalm 111:2 (NKJV)</em></p>
 
-* Schools and universities teach it as settled: **science has disproven the Bible** – the Big Bang made the universe billions of years ago, life evolved, man from apelike ancestors, Genesis is myth
+* Many students come away believing that **science has disproven the Bible** – taught as settled: the Big Bang made the universe billions of years ago, life evolved, man from apelike ancestors, Genesis is myth
 * Science done well – observations first, assumptions named – **supports creation**, and with it the Bible
 * This deck: mutations and selection **vary kinds, they do not build them** – the design is real
 
