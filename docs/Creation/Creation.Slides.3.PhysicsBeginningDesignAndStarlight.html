@@ -34,8 +34,9 @@
 
 <p style="font-family: 'EB Garamond', serif; font-style: italic;">"The works of the LORD are great, **Studied by all who have pleasure in them**."</p><p style="text-align: right; margin-top: -1.25em; margin-bottom: -0.75em;"> <em>Psalm 111:2 (NKJV)</em></p>
 
-* Many students come away believing that **science has disproven the Bible** – taught as settled: the Big Bang made the universe billions of years ago, life evolved, man from apelike ancestors, Genesis is myth
+* Many students come away believing that **science has disproven the Bible** – taught as settled: the Big Bang made the universe billions of years ago, life evolved, man from apelike ancestors, Genesis is legend
 * Science done well – observations first, assumptions named – **supports a Creator**, and it has not disproven the Bible's timeline
+  * No-God assumptions yield predictions contradicting the evidence; God-permitted assumptions with biblical context yield predictions that match
 * This deck: the heavens **declare a beginning and a Designer** – and starlight is a question to study, not a proof against the text
 
 ---
